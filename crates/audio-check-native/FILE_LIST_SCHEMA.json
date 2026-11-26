@@ -1,0 +1,9 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:mixtape:audio-check:file-list:1",
+  "type": "array",
+  "minItems": 1,
+  "maxItems": 256,
+  "items": {"type": "string", "minLength": 4, "maxLength": 32768},
+  "$comment": "Native M2A validation additionally requires ordinary absolute local Windows paths, rejects device/stream/traversal forms, and caps the entire UTF-8 document at 1MiB. A JSON Schema string check alone does not authorize filesystem access."
+}

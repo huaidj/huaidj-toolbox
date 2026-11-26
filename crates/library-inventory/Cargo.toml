@@ -1,0 +1,23 @@
+[package]
+name = "huaidj-library-inventory"
+version = "0.1.1-library.1"
+edition = "2021"
+publish = false
+license = "GPL-3.0-or-later"
+
+[build-dependencies]
+huaidj-app-icon-resources = { path = "../huaidj-app-icon-resources" }
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+huaidj-audio-prepare = { path = "../audio-prepare" }
+huaidj-purchase-budget = { path = "../purchase-budget" }
+huaidj-conversion-core = { path = "../conversion-core" }
+huaidj-identity-cover = { path = "../identity-cover" }
+
+[[bin]]
+name = "HuaiDJInventoryPilot"
+path = "src/main.rs"
+

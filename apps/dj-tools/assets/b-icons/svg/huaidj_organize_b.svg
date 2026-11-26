@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Mixtape Organize · B折叠磁带</title>
+  <desc id="desc">B折叠磁带轮廓的几何整理稿。原生矢量路径，透明背景，无嵌入位图；统一至少12%画布留白。视觉待确认。</desc>
+  <defs><linearGradient id="color" x1="0" y1="0" x2="0.7" y2="1" gradientUnits="objectBoundingBox"><stop offset="0" stop-color="#F18437"/><stop offset="1" stop-color="#E9762E"/></linearGradient></defs>
+  <g id="mark" fill="url(#color)" transform="translate(26.475037821 1.481089259) scale(0.756429652)"><path d="M148 370 C148 341 159 324 184 309 L492 166 C514 155 537 153 561 164 L1074 366 C1094 374 1104 393 1104 419 L1104 471 C1104 495 1094 509 1073 519 L925 579 C907 586 890 583 872 576 L252 370 C243 367 239 371 239 382 L239 589 L177 563 C157 555 148 540 148 515 Z"/><path d="M148 699 C148 672 159 655 182 642 L426 502 C449 489 468 489 492 501 L1078 755 C1096 763 1104 780 1104 803 L1104 961 C1104 978 1096 988 1082 997 L1070 983 C1068 975 1064 967 1052 963 L251 670 C242 666 239 671 239 683 L239 880 L175 854 C158 847 148 834 148 812 Z"/><path d="M173 904 L407 777 C428 765 449 765 471 776 L1055 966 L689 1149 C661 1165 637 1165 609 1152 L186 968 C148 951 147 921 173 904 Z"/></g>
+</svg>

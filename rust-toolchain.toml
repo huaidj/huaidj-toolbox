@@ -1,0 +1,6 @@
+# Pin the toolchain the offline build is verified against (U3-A / Q37).
+# rustup resolves this automatically inside the checkout; if 1.98.1 is not
+# installed, rustup will offer to install it — machines without network access
+# must pre-install it: rustup toolchain install 1.98.1
+[toolchain]
+channel = "1.98.1"

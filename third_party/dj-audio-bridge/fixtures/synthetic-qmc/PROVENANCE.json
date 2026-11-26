@@ -1,0 +1,126 @@
+{
+  "artifacts": [
+    {
+      "bytes": 264644,
+      "path": "qmc0_static_raw.bin",
+      "sha256": "d165a7c12016d22f27dc92b45d89b2cd6802106ea546d7a2f4320f9355524afc"
+    },
+    {
+      "bytes": 0,
+      "path": "qmc0_static_suffix.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 264644,
+      "path": "qmc0_static_target.bin",
+      "sha256": "d56b61169195185903e3170eab8e8d34aeb1bd9522a86db00dbb641d45fb7289"
+    },
+    {
+      "bytes": 264644,
+      "path": "mflac_map_raw.bin",
+      "sha256": "869e0c7974d6eb94b8b935046f2771d47b4e137703745d7cf64adcdc6aa1056f"
+    },
+    {
+      "bytes": 16,
+      "path": "mflac_map_suffix.bin",
+      "sha256": "3ea9921e9bc64a1ebe2db115d9a0c8dc19544123b5dc68082beb01f7177dc8aa"
+    },
+    {
+      "bytes": 264644,
+      "path": "mflac_map_target.bin",
+      "sha256": "d56b61169195185903e3170eab8e8d34aeb1bd9522a86db00dbb641d45fb7289"
+    },
+    {
+      "bytes": 8,
+      "path": "mflac_map_key.bin",
+      "sha256": "7fc8f03a4598513f47b585daf302a4a397ca3ef46fbbec2a0e94bc04f4ded768"
+    },
+    {
+      "bytes": 12,
+      "path": "mflac_map_key_raw.bin",
+      "sha256": "e4623360df7ec4a8c8c3171add568c7bd800133afb9ae1ade0595b7bf82855d0"
+    },
+    {
+      "bytes": 264644,
+      "path": "mgg_map_raw.bin",
+      "sha256": "b4743b1230fbf723db729195eae320ec717fbf2212687e2d703a8921b2886b7d"
+    },
+    {
+      "bytes": 16,
+      "path": "mgg_map_suffix.bin",
+      "sha256": "e27fefc61e8d6592c2f1b85ec957fc48d81dc80759c8dd58c42a0862ed6a2a63"
+    },
+    {
+      "bytes": 264644,
+      "path": "mgg_map_target.bin",
+      "sha256": "d56b61169195185903e3170eab8e8d34aeb1bd9522a86db00dbb641d45fb7289"
+    },
+    {
+      "bytes": 8,
+      "path": "mgg_map_key.bin",
+      "sha256": "952fc48214c54b6d31c169f954dae5083541a469d52cfdf6abce22e7cb37e810"
+    },
+    {
+      "bytes": 12,
+      "path": "mgg_map_key_raw.bin",
+      "sha256": "d6133cce314a4c545a714e50a879ab17f19e266a1ca0e050309ab1276aaef3b1"
+    },
+    {
+      "bytes": 264644,
+      "path": "mflac_rc4_raw.bin",
+      "sha256": "abd9ea5d354362d325ff800ad570c756725552ddcdc3639a47d9418c10c69749"
+    },
+    {
+      "bytes": 692,
+      "path": "mflac_rc4_suffix.bin",
+      "sha256": "ac47af8d78de688f5a0526cbfe7283ce04c4e69657f72bbacbd83ccc34d22b03"
+    },
+    {
+      "bytes": 264644,
+      "path": "mflac_rc4_target.bin",
+      "sha256": "d56b61169195185903e3170eab8e8d34aeb1bd9522a86db00dbb641d45fb7289"
+    },
+    {
+      "bytes": 515,
+      "path": "mflac_rc4_key.bin",
+      "sha256": "a45dfbd6e76cd2e11ff4192f5be547c081130e9ee39e5530014affcaee763433"
+    },
+    {
+      "bytes": 688,
+      "path": "mflac_rc4_key_raw.bin",
+      "sha256": "375a4a932cfa035b953c96dbd18d4424419c522db1a7d8ae817eeb3fc52443b9"
+    },
+    {
+      "bytes": 264644,
+      "path": "mflac0_rc4_raw.bin",
+      "sha256": "8607ba667c0449805724fcdb7a77ba1b8052a59bf886019d88850a2da4b7690a"
+    },
+    {
+      "bytes": 692,
+      "path": "mflac0_rc4_suffix.bin",
+      "sha256": "e4cb7677e4f9fa438c2d3832796f682f7018b95a8c2d3e24d642949265a3e1b5"
+    },
+    {
+      "bytes": 264644,
+      "path": "mflac0_rc4_target.bin",
+      "sha256": "d56b61169195185903e3170eab8e8d34aeb1bd9522a86db00dbb641d45fb7289"
+    },
+    {
+      "bytes": 515,
+      "path": "mflac0_rc4_key.bin",
+      "sha256": "8b4801b6ea80484c40b75d5b24e3eb6de8c7cafc84afe7a962c180764d171172"
+    },
+    {
+      "bytes": 688,
+      "path": "mflac0_rc4_key_raw.bin",
+      "sha256": "84365cc90a92611ab8824539cc93e37e3e6395dac4e1b654bd6901feb5a39d57"
+    }
+  ],
+  "audio": "generated integer triangle PCM16 tone; 3 seconds, 44100 Hz, mono",
+  "client_credentials": false,
+  "independent_historical_oracle": false,
+  "keys": "invented test-only byte sequences",
+  "license": "GPL-3.0-or-later",
+  "recorded_music": false,
+  "schema": "mixtape.public-synthetic-qmc.v1"
+}

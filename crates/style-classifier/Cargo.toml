@@ -1,0 +1,23 @@
+[package]
+name = "huaidj-style-classifier"
+version = "0.1.0"
+edition = "2021"
+license.workspace = true
+publish = false
+
+[build-dependencies]
+huaidj-app-icon-resources = { path = "../huaidj-app-icon-resources" }
+
+[dependencies]
+anyhow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+rustfft = "=6.4.1"
+ort = { version = "=2.0.0-rc.10", default-features = false, features = ["std", "load-dynamic"] }
+huaidj-audio-prepare = { path = "../audio-prepare" }
+huaidj-identity-cover = { path = "../identity-cover" }
+
+[[bin]]
+name = "HuaiDJStyle"
+path = "src/main.rs"

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Mixtape Inspect · B折叠磁带</title>
+  <desc id="desc">B折叠磁带轮廓的几何整理稿。原生矢量路径，透明背景，无嵌入位图；统一至少12%画布留白。视觉待确认。</desc>
+  <defs><linearGradient id="color" x1="0" y1="0" x2="0.7" y2="1" gradientUnits="objectBoundingBox"><stop offset="0" stop-color="#8BB8F0"/><stop offset="1" stop-color="#6B9CE3"/></linearGradient></defs>
+  <g id="mark" fill="url(#color)" transform="translate(2.333366727 -7.472450411) scale(0.793094236)"><path d="M151 487 C151 443 161 422 196 400 L592 174 C617 159 645 155 673 171 L1069 410 C1091 424 1104 448 1104 479 L1104 736 L406 335 L406 1103 L181 971 C160 958 151 941 151 912 Z"/><path d="M819 590 L1104 752 L1104 910 C1104 947 1092 965 1063 982 L834 1103 C808 1117 784 1119 756 1119 L711 1119 C699 1119 687 1114 677 1104 L427 854 L785 854 L819 888 Z"/><path d="M785 854 L819 888 L819 1110 C808 1116 797 1119 785 1119 Z" fill="#5188CB" fill-opacity="0.72"/></g>
+</svg>

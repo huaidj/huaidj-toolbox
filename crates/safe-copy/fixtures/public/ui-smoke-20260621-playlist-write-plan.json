@@ -1,0 +1,526 @@
+{
+  "generated_at": "2026-06-21T12:50:22",
+  "mode": "dry-run",
+  "folder_name": "Example label 03668",
+  "include_low_confidence": false,
+  "include_library_only": false,
+  "min_tracks": 1,
+  "totals": {
+    "sets": 1,
+    "tracks_to_add": 14,
+    "skipped_records": 1,
+    "low_confidence_included": 0,
+    "library_only_included": 0,
+    "sets_below_min_tracks": 0
+  },
+  "playlists": [
+    {
+      "source_audit": "X:\\MixtapeSamples\\resource-03669.txt",
+      "playlist_name": "Example label 00025",
+      "set_name": "Example label 00025",
+      "track_ids": [
+        "Example label 00026",
+        "Example label 00033",
+        "Example label 00041",
+        "Example label 00050",
+        "Example label 00057",
+        "Example label 00065",
+        "Example label 00074",
+        "Example label 00065",
+        "Example label 00083",
+        "Example label 00090",
+        "Example label 00098",
+        "Example label 00107",
+        "Example label 00115",
+        "Example label 00123"
+      ],
+      "records": [
+        {
+          "index": 1,
+          "input": {
+            "index": 1,
+            "raw": "Example label 03670",
+            "name": "Example Track One",
+            "artist": "Example label 00029",
+            "album": "Example label 01268"
+          },
+          "status": "playlist_found",
+          "selected": {
+            "id": "Example label 00026",
+            "title": "Example Track One",
+            "artist": "Example label 00029",
+            "album": "Example label 00030",
+            "bpm": 123.0,
+            "key": "Example label 00031",
+            "rating": 0,
+            "play_count": 0,
+            "length": 611,
+            "bitrate": 320,
+            "sample_rate": 44100,
+            "file_path": "X:\\MixtapeSamples\\resource-00032.mp3",
+            "score": 0.8888,
+            "title_score": 1.0,
+            "artist_score": 1.0,
+            "album_score": 0.2353,
+            "file_artist": "Example label 00029",
+            "file_title": "Example Track One"
+          },
+          "track_id": "Example label 00026"
+        },
+        {
+          "index": 2,
+          "input": {
+            "index": 2,
+            "raw": "Example label 03671",
+            "name": "Example label 03672",
+            "artist": "Example label 00037",
+            "album": "Example label 01268"
+          },
+          "status": "playlist_found",
+          "selected": {
+            "id": "Example label 00033",
+            "title": "Example label 00036",
+            "artist": "Example label 00037",
+            "album": "Example label 00038",
+            "bpm": 110.0,
+            "key": "Example label 00039",
+            "rating": 0,
+            "play_count": 0,
+            "length": 399,
+            "bitrate": 320,
+            "sample_rate": 44100,
+            "file_path": "X:\\MixtapeSamples\\resource-00040.mp3",
+            "score": 0.8828,
+            "title_score": 1.0,
+            "artist_score": 1.0,
+            "album_score": 0.16,
+            "file_artist": "Example label 00037",
+            "file_title": "Example label 00036"
+          },
+          "track_id": "Example label 00033"
+        },
+        {
+          "index": 3,
+          "input": {
+            "index": 3,
+            "raw": "Example label 03673",
+            "name": "Example label 03674",
+            "artist": "Example label 03674",
+            "album": "Example label 01268"
+          },
+          "status": "playlist_found",
+          "selected": {
+            "id": "Example label 00041",
+            "title": "Example label 00044",
+            "artist": "Example label 00045",
+            "album": "Example label 00046",
+            "bpm": 115.0,
+            "key": "Example label 00047",
+            "rating": 0,
+            "play_count": 0,
+            "length": 269,
+            "bitrate": 320,
+            "sample_rate": 44100,
+            "file_path": "X:\\MixtapeSamples\\resource-00048.mp3",
+            "score": 0.87,
+            "title_score": 1.0,
+            "artist_score": 1.0,
+            "album_score": 0.0,
+            "file_artist": "Example label 00049",
+            "file_title": "Example label 00044"
+          },
+          "track_id": "Example label 00041"
+        },
+        {
+          "index": 4,
+          "input": {
+            "index": 4,
+            "raw": "Example label 03675",
+            "name": "Example label 00053",
+            "artist": "Example label 00054",
+            "album": "Example label 01268"
+          },
+          "status": "playlist_found",
+          "selected": {
+            "id": "Example label 00050",
+            "title": "Example label 00053",
+            "artist": "Example label 00054",
+            "album": "Example label 00053",
+            "bpm": 110.0,
+            "key": "Example label 00055",
+            "rating": 0,
+            "play_count": 0,
+            "length": 292,
+            "bitrate": 320,
+            "sample_rate": 44100,
+            "file_path": "X:\\MixtapeSamples\\resource-00056.mp3",
+            "score": 0.9,
+            "title_score": 1.0,
+            "artist_score": 1.0,
+            "album_score": 0.375,
+            "file_artist": "Example label 00054",
+            "file_title": "Example label 00053"
+          },
+          "track_id": "Example label 00050"
+        },
+        {
+          "index": 6,
+          "input": {
+            "index": 6,
+            "raw": "Example label 03676",
+            "name": "Example label 00060",
+            "artist": "Example label 00061",
+            "album": "Example label 01268"
+          },
+          "status": "playlist_found",
+          "selected": {
+            "id": "Example label 00057",
+            "title": "Example label 00060",
+            "artist": "Example label 00061",
+            "album": "Example label 00062",
+            "bpm": 125.0,
+            "key": "Example label 00063",
+            "rating": 0,
+            "play_count": 0,
+            "length": 338,
+            "bitrate": 320,
+            "sample_rate": 44100,
+            "file_path": "X:\\MixtapeSamples\\resource-00064.mp3",
+            "score": 0.8871,
+            "title_score": 1.0,
+            "artist_score": 1.0,
+            "album_score": 0.2143,
+            "file_artist": "Example label 00061",
+            "file_title": "Example label 00060"
+          },
+          "track_id": "Example label 00057"
+        },
+        {
+          "index": 7,
+          "input": {
+            "index": 7,
+            "raw": "Example label 03677",
+            "name": "Example label 00068",
+            "artist": "Example label 03678",
+            "album": "Example label 01268"
+          },
+          "status": "playlist_found",
+          "selected": {
+            "id": "Example label 00065",
+            "title": "Example label 00068",
+            "artist": "Example label 00069",
+            "album": "Example label 00070",
+            "bpm": 122.0,
+            "key": "Example label 00071",
+            "rating": 0,
+            "play_count": 0,
+            "length": 367,
+            "bitrate": 320,
+            "sample_rate": 44100,
+            "file_path": "X:\\MixtapeSamples\\resource-00072.mp3",
+            "score": 0.8768,
+            "title_score": 1.0,
+            "artist_score": 1.0,
+            "album_score": 0.0851,
+            "file_artist": "Example label 00073",
+            "file_title": "Example label 00068"
+          },
+          "track_id": "Example label 00065"
+        },
+        {
+          "index": 8,
+          "input": {
+            "index": 8,
+            "raw": "Example label 03679",
+            "name": "Example label 00077",
+            "artist": "Example label 00078",
+            "album": "Example label 01268"
+          },
+          "status": "playlist_found",
+          "selected": {
+            "id": "Example label 00074",
+            "title": "Example label 00077",
+            "artist": "Example label 00078",
+            "album": "Example label 00079",
+            "bpm": 128.0,
+            "key": "Example label 00080",
+            "rating": 0,
+            "play_count": 0,
+            "length": 347,
+            "bitrate": 320,
+            "sample_rate": 44100,
+            "file_path": "X:\\MixtapeSamples\\resource-00081.mp3",
+            "score": 0.8967,
+            "title_score": 1.0,
+            "artist_score": 1.0,
+            "album_score": 0.3333,
+            "file_artist": "Example label 00078",
+            "file_title": "Example label 00077"
+          },
+          "track_id": "Example label 00074"
+        },
+        {
+          "index": 9,
+          "input": {
+            "index": 9,
+            "raw": "Example label 03680",
+            "name": "Example label 00068",
+            "artist": "Example label 03678",
+            "album": "Example label 01268"
+          },
+          "status": "playlist_found",
+          "selected": {
+            "id": "Example label 00065",
+            "title": "Example label 00068",
+            "artist": "Example label 00069",
+            "album": "Example label 00070",
+            "bpm": 122.0,
+            "key": "Example label 00071",
+            "rating": 0,
+            "play_count": 0,
+            "length": 367,
+            "bitrate": 320,
+            "sample_rate": 44100,
+            "file_path": "X:\\MixtapeSamples\\resource-00072.mp3",
+            "score": 0.8768,
+            "title_score": 1.0,
+            "artist_score": 1.0,
+            "album_score": 0.0851,
+            "file_artist": "Example label 00073",
+            "file_title": "Example label 00068"
+          },
+          "track_id": "Example label 00065"
+        },
+        {
+          "index": 10,
+          "input": {
+            "index": 10,
+            "raw": "Example label 03681",
+            "name": "Example label 00086",
+            "artist": "Example label 03682",
+            "album": "Example label 01268"
+          },
+          "status": "playlist_found",
+          "selected": {
+            "id": "Example label 00083",
+            "title": "Example label 00086",
+            "artist": "Example label 00087",
+            "album": "Example label 00086",
+            "bpm": 130.0,
+            "key": "Example label 00088",
+            "rating": 0,
+            "play_count": 0,
+            "length": 389,
+            "bitrate": 320,
+            "sample_rate": 44100,
+            "file_path": "X:\\MixtapeSamples\\resource-00089.mp3",
+            "score": 0.8789,
+            "title_score": 1.0,
+            "artist_score": 1.0,
+            "album_score": 0.1111,
+            "file_artist": "Example label 00087",
+            "file_title": "Example label 00086"
+          },
+          "track_id": "Example label 00083"
+        },
+        {
+          "index": 11,
+          "input": {
+            "index": 11,
+            "raw": "Example label 03683",
+            "name": "Example label 00093",
+            "artist": "Example label 00094",
+            "album": "Example label 01268"
+          },
+          "status": "playlist_found",
+          "selected": {
+            "id": "Example label 00090",
+            "title": "Example label 00093",
+            "artist": "Example label 00094",
+            "album": "Example label 00095",
+            "bpm": 128.0,
+            "key": "Example label 00096",
+            "rating": 0,
+            "play_count": 0,
+            "length": 438,
+            "bitrate": 320,
+            "sample_rate": 44100,
+            "file_path": "X:\\MixtapeSamples\\resource-00097.mp3",
+            "score": 0.8833,
+            "title_score": 1.0,
+            "artist_score": 1.0,
+            "album_score": 0.1667,
+            "file_artist": "Example label 00094",
+            "file_title": "Example label 00093"
+          },
+          "track_id": "Example label 00090"
+        },
+        {
+          "index": 12,
+          "input": {
+            "index": 12,
+            "raw": "Example label 03684",
+            "name": "Example label 00101",
+            "artist": "Example label 03685",
+            "album": "Example label 01268"
+          },
+          "status": "playlist_found",
+          "selected": {
+            "id": "Example label 00098",
+            "title": "Example label 00101",
+            "artist": "Example label 00102",
+            "album": "Example label 00103",
+            "bpm": 124.0,
+            "key": "Example label 00104",
+            "rating": 0,
+            "play_count": 0,
+            "length": 377,
+            "bitrate": 320,
+            "sample_rate": 44100,
+            "file_path": "X:\\MixtapeSamples\\resource-00105.mp3",
+            "score": 0.8767,
+            "title_score": 1.0,
+            "artist_score": 1.0,
+            "album_score": 0.0833,
+            "file_artist": "Example label 00106",
+            "file_title": "Example label 00101"
+          },
+          "track_id": "Example label 00098"
+        },
+        {
+          "index": 13,
+          "input": {
+            "index": 13,
+            "raw": "Example label 03686",
+            "name": "Example label 03687",
+            "artist": "Example label 00111",
+            "album": "Example label 01268"
+          },
+          "status": "playlist_found",
+          "selected": {
+            "id": "Example label 00107",
+            "title": "Example label 00110",
+            "artist": "Example label 00111",
+            "album": "Example label 00112",
+            "bpm": 122.0,
+            "key": "Example label 00113",
+            "rating": 0,
+            "play_count": 0,
+            "length": 399,
+            "bitrate": 320,
+            "sample_rate": 44100,
+            "file_path": "X:\\MixtapeSamples\\resource-00114.mp3",
+            "score": 0.8868,
+            "title_score": 1.0,
+            "artist_score": 1.0,
+            "album_score": 0.2105,
+            "file_artist": "Example label 00111",
+            "file_title": "Example label 00110"
+          },
+          "track_id": "Example label 00107"
+        },
+        {
+          "index": 14,
+          "input": {
+            "index": 14,
+            "raw": "Example label 03688",
+            "name": "Example label 00118",
+            "artist": "Example label 00119",
+            "album": "Example label 01268"
+          },
+          "status": "playlist_found",
+          "selected": {
+            "id": "Example label 00115",
+            "title": "Example label 00118",
+            "artist": "Example label 00119",
+            "album": "Example label 00120",
+            "bpm": 120.0,
+            "key": "Example label 00121",
+            "rating": 0,
+            "play_count": 0,
+            "length": 450,
+            "bitrate": 320,
+            "sample_rate": 44100,
+            "file_path": "X:\\MixtapeSamples\\resource-00122.mp3",
+            "score": 0.878,
+            "title_score": 1.0,
+            "artist_score": 1.0,
+            "album_score": 0.1,
+            "file_artist": "Example label 00119",
+            "file_title": "Example label 00118"
+          },
+          "track_id": "Example label 00115"
+        },
+        {
+          "index": 15,
+          "input": {
+            "index": 15,
+            "raw": "Example label 03689",
+            "name": "Example label 00126",
+            "artist": "Example label 03690",
+            "album": "Example label 01268"
+          },
+          "status": "playlist_found",
+          "selected": {
+            "id": "Example label 00123",
+            "title": "Example label 00126",
+            "artist": "Example label 00127",
+            "album": "Example label 00128",
+            "bpm": 119.89,
+            "key": "Example label 00104",
+            "rating": 0,
+            "play_count": 0,
+            "length": 431,
+            "bitrate": 320,
+            "sample_rate": 44100,
+            "file_path": "X:\\MixtapeSamples\\resource-00129.mp3",
+            "score": 0.8845,
+            "title_score": 1.0,
+            "artist_score": 1.0,
+            "album_score": 0.1818,
+            "file_artist": "Example label 00127",
+            "file_title": "Example label 00126"
+          },
+          "track_id": "Example label 00123"
+        }
+      ],
+      "skipped": [
+        {
+          "index": 5,
+          "input": {
+            "index": 5,
+            "raw": "Example label 03691",
+            "name": "Example Missing Track (Dub)",
+            "artist": "Example Artist One & Two",
+            "album": "Example label 01268"
+          },
+          "status": "missing",
+          "selected": {
+            "id": "Example label 03692",
+            "title": "Example label 03693",
+            "artist": "Example label 03694",
+            "album": "Example label 03695",
+            "bpm": 139.31,
+            "key": "Example label 00353",
+            "rating": 0,
+            "play_count": 0,
+            "length": 185,
+            "bitrate": 320,
+            "sample_rate": 44100,
+            "file_path": "X:\\MixtapeSamples\\resource-03696.mp3",
+            "score": 0.6245,
+            "title_score": 0.96,
+            "artist_score": 0.16,
+            "album_score": 0.2667,
+            "file_artist": "Example label 03694",
+            "file_title": "Example label 03693"
+          },
+          "track_id": ""
+        }
+      ],
+      "track_count": 14,
+      "skipped_count": 1,
+      "below_min_tracks": false
+    }
+  ]
+}

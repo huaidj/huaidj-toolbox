@@ -1,0 +1,589 @@
+{
+  "family": "HuaiDJ Cut Rhythm",
+  "version": "2026-10-14.1",
+  "colors": {
+    "black": "#080A08",
+    "green": "#B6FF3B"
+  },
+  "original_vector": true,
+  "marks": [
+    {
+      "id": "huaidj",
+      "label": "坏DJ",
+      "english": "HuaiDJ"
+    },
+    {
+      "id": "toolbox",
+      "label": "坏DJ工具箱",
+      "english": "HuaiDJ Toolbox"
+    },
+    {
+      "id": "atlas",
+      "label": "Atlas 数据库",
+      "english": "Atlas"
+    }
+  ],
+  "files": [
+    {
+      "path": "brand/DESIGN_NOTES.md",
+      "bytes": 1953,
+      "sha256": "87f5753f8528dc2b0d25a3423226312257b0cf5266e224c7862b52e9b2ac16ed"
+    },
+    {
+      "path": "brand/NOTO_FONT_LICENSE.txt",
+      "bytes": 14712,
+      "sha256": "849f4ea9c214fa4ac3593b770c699f387534b11ce671264c1b10d85bdcb5997b"
+    },
+    {
+      "path": "brand/atlas/atlas.ico",
+      "bytes": 9091,
+      "sha256": "3147d47efecfe788faf0a2e2455d9819c29823e00a2b2a1638d3c590fc324055"
+    },
+    {
+      "path": "brand/atlas/atlas_app.svg",
+      "bytes": 579,
+      "sha256": "77a5d5d45f24829e9ce19aab0f3f08807bb9300ceae4506f96e0155bcea9402e"
+    },
+    {
+      "path": "brand/atlas/atlas_app_1024.png",
+      "bytes": 22185,
+      "sha256": "aa7e21d64e1ee4d4d42c4d55c11538b3b100eeb8df0ba3f631b5a90beba648af"
+    },
+    {
+      "path": "brand/atlas/atlas_app_128.png",
+      "bytes": 1752,
+      "sha256": "c507c238e149a1cb21f9d06e7d255b1484e1de6f49513a0bc464b9294dcb5d59"
+    },
+    {
+      "path": "brand/atlas/atlas_app_16.png",
+      "bytes": 477,
+      "sha256": "58a45db740fbd0a1e5116eb8198151bdab9fe089997ddd71b2c1ba70814f4b6b"
+    },
+    {
+      "path": "brand/atlas/atlas_app_20.png",
+      "bytes": 603,
+      "sha256": "0574c4a98515568bb4220e2389eae0ef407314f5b80ce6a8bcea8ce8014c181d"
+    },
+    {
+      "path": "brand/atlas/atlas_app_24.png",
+      "bytes": 633,
+      "sha256": "f14b2a629bb1224b471d18b9af3a61c698c0fd6dc28314e7e482a492bb345463"
+    },
+    {
+      "path": "brand/atlas/atlas_app_256.png",
+      "bytes": 3301,
+      "sha256": "25bd6243131dee156d201f9f91e406bbd7fc1d14b8f46739a56497fd2782cb62"
+    },
+    {
+      "path": "brand/atlas/atlas_app_32.png",
+      "bytes": 669,
+      "sha256": "fc6d83b72cb35c8d1e882182b0d382117d4dbb9b06a846f96a0f00c7c0e604de"
+    },
+    {
+      "path": "brand/atlas/atlas_app_48.png",
+      "bytes": 943,
+      "sha256": "e16115c767eeaa3a7c1649b5dfa74673eedeeff396c13683b06333e4b2fe9069"
+    },
+    {
+      "path": "brand/atlas/atlas_app_64.png",
+      "bytes": 1042,
+      "sha256": "1e615c9f195e1aa811e82d548ea7143ff558648311a88a9c3a551ef99d605c32"
+    },
+    {
+      "path": "brand/atlas/atlas_black.svg",
+      "bytes": 534,
+      "sha256": "5e42220c3569275d4d62d9e86972496b84e3a0c7a23402bc60d661fdf1b54756"
+    },
+    {
+      "path": "brand/atlas/atlas_black_1024.png",
+      "bytes": 23208,
+      "sha256": "016f99555bd97889fc5ed78cf7a9d1c89e3b244c62eba8d5a9fe542b6099ed7b"
+    },
+    {
+      "path": "brand/atlas/atlas_green.svg",
+      "bytes": 534,
+      "sha256": "0087da43046d4d9ea79736e44b5d4abdd4ce12f640c785b9fef8bb93b406d3c8"
+    },
+    {
+      "path": "brand/atlas/atlas_green_1024.png",
+      "bytes": 22510,
+      "sha256": "d4bebd0fa4eddd6108c4cbc498bb1046d3db5ac5fd980e332d0c162e79da0d39"
+    },
+    {
+      "path": "brand/atlas/atlas_transparent_128.png",
+      "bytes": 1847,
+      "sha256": "16ea42123cf311e61bd436e7dece922621030d91b73fbddabdabdfaaa1e2a1a8"
+    },
+    {
+      "path": "brand/atlas/atlas_transparent_16.png",
+      "bytes": 422,
+      "sha256": "10aaef2f8ed28eb3615b012de450dcb58da711029ed536b30f0b5fec0282f6a2"
+    },
+    {
+      "path": "brand/atlas/atlas_transparent_20.png",
+      "bytes": 542,
+      "sha256": "b01b2d27f8c798e0a3a8a3d54023bae8848764eb722417e9aae72ccdfa3901c6"
+    },
+    {
+      "path": "brand/atlas/atlas_transparent_24.png",
+      "bytes": 549,
+      "sha256": "81aa3381efd6e753f0f6b1212e23a2677af4e10439abc1df4088c921dc46c1e2"
+    },
+    {
+      "path": "brand/atlas/atlas_transparent_256.png",
+      "bytes": 3644,
+      "sha256": "182af334181218d9c60af8ea3bb475e87f50e75aacc30a8b8784e9b5d017e1f7"
+    },
+    {
+      "path": "brand/atlas/atlas_transparent_32.png",
+      "bytes": 650,
+      "sha256": "5f17e512874ffe6488c619f0a5df5f065f2b567a3cf472977e5e922ba1b92d2a"
+    },
+    {
+      "path": "brand/atlas/atlas_transparent_48.png",
+      "bytes": 934,
+      "sha256": "f366d332feb6916996e2b2ad48b7abe9bc9d6defa965ae740b0bf1f296422150"
+    },
+    {
+      "path": "brand/atlas/atlas_transparent_64.png",
+      "bytes": 1063,
+      "sha256": "a1a8b6b806335583f405b32e459ffb79b5102fc5b4ce50c656b2688727546fca"
+    },
+    {
+      "path": "brand/atlas/atlas_white.svg",
+      "bytes": 534,
+      "sha256": "006fd4b54aa7b069f308c483ed5413ff40bc9ba8a016824f9203ba83d784834a"
+    },
+    {
+      "path": "brand/atlas/atlas_white_1024.png",
+      "bytes": 19517,
+      "sha256": "7377fe802197721aa9a885ff9cd830904b173a7f2bc8bee5075d65c75c730f50"
+    },
+    {
+      "path": "brand/build_brand.py",
+      "bytes": 8557,
+      "sha256": "1c95710c9a444db67d5fae325944be92c5eb264228342e3aad55d313b454550a"
+    },
+    {
+      "path": "brand/build_lockups.py",
+      "bytes": 1669,
+      "sha256": "0852f9481938ad47cfbba60f1dfa85f74198730782e40d0cce3bea67fb66483b"
+    },
+    {
+      "path": "brand/huaidj/huaidj.ico",
+      "bytes": 4308,
+      "sha256": "0b7aaf3111500b0ede3ac11177c9e003e9bb0d5343a73a90dbf350dac0576a80"
+    },
+    {
+      "path": "brand/huaidj/huaidj_app.svg",
+      "bytes": 559,
+      "sha256": "6843a0d0ca3dae7386be6394f3b07addd6db27e943592d86d253fd980eb1fd57"
+    },
+    {
+      "path": "brand/huaidj/huaidj_app_1024.png",
+      "bytes": 7918,
+      "sha256": "258c8f66fe3f440d7b17f7c2eae7c86d45c573ebaa2d0edf4d61aff01a099843"
+    },
+    {
+      "path": "brand/huaidj/huaidj_app_128.png",
+      "bytes": 793,
+      "sha256": "5b340ba1cc74f1370182e2f39999f5f5441038479df1c6b2fe69a25686b5eb2c"
+    },
+    {
+      "path": "brand/huaidj/huaidj_app_16.png",
+      "bytes": 297,
+      "sha256": "e10d427eb80e4192fe221dc5ddb6f5e9ba0099d5386cbda267e790586e255dc1"
+    },
+    {
+      "path": "brand/huaidj/huaidj_app_20.png",
+      "bytes": 420,
+      "sha256": "a7f34e36692453c71097d19abfeacf69e1706c653238f9edc7cd1da283b21eb2"
+    },
+    {
+      "path": "brand/huaidj/huaidj_app_24.png",
+      "bytes": 373,
+      "sha256": "877cc8a3c34dfca6174eb56d7edf51613625021ce3809b28308416510ee0a15b"
+    },
+    {
+      "path": "brand/huaidj/huaidj_app_256.png",
+      "bytes": 1414,
+      "sha256": "1e6eafb85f835510a4bc9945849a02a5d642317d6b270fc1cf4a4feb15c223ae"
+    },
+    {
+      "path": "brand/huaidj/huaidj_app_32.png",
+      "bytes": 340,
+      "sha256": "a2614d53a4d76066df19b7a4cb0186f39ee7b96f9a5370b0e79f5eb650f6da5b"
+    },
+    {
+      "path": "brand/huaidj/huaidj_app_48.png",
+      "bytes": 498,
+      "sha256": "d8e70d74637b6689b86d0539519ed29577d12cfb2fb3abaaed7f9644d69a2d60"
+    },
+    {
+      "path": "brand/huaidj/huaidj_app_64.png",
+      "bytes": 503,
+      "sha256": "59ea44e2d96abc8396436910805d041208fe7da820a0b94d0bbdbae8bfac9a6f"
+    },
+    {
+      "path": "brand/huaidj/huaidj_black.svg",
+      "bytes": 514,
+      "sha256": "302e49f3f26674cdb0d96224e7bd1c6a1ef0a1d0d6ad5fee44d0ca615a8f04d2"
+    },
+    {
+      "path": "brand/huaidj/huaidj_black_1024.png",
+      "bytes": 7915,
+      "sha256": "a468c70bcbecaa0549bb921adf14752ca8667ae852dbc1ed64a3b3f72597b955"
+    },
+    {
+      "path": "brand/huaidj/huaidj_green.svg",
+      "bytes": 514,
+      "sha256": "939d5d3a37054ab370bb6c1a23f206a5711c20097d8e73df6b2e7d47e814fa68"
+    },
+    {
+      "path": "brand/huaidj/huaidj_green_1024.png",
+      "bytes": 7905,
+      "sha256": "0c9aef237ad84eadaac6c1aafcd854e27eeb22188e81109cb392ee2d06c52368"
+    },
+    {
+      "path": "brand/huaidj/huaidj_transparent_128.png",
+      "bytes": 773,
+      "sha256": "96c78189314279c524f31c9c1a0e579016cfbd8f5c1094786cec4da666d8329a"
+    },
+    {
+      "path": "brand/huaidj/huaidj_transparent_16.png",
+      "bytes": 290,
+      "sha256": "8f00074ebaa0d5d2a9ac77cf24c54e3983596e253d498a488fbfeaa5a95d4ac8"
+    },
+    {
+      "path": "brand/huaidj/huaidj_transparent_20.png",
+      "bytes": 392,
+      "sha256": "75093d76923a9910aa5715637ab7692be75825b8452ce7090b4810ff6ae7a89c"
+    },
+    {
+      "path": "brand/huaidj/huaidj_transparent_24.png",
+      "bytes": 344,
+      "sha256": "8dda1d4b16edbf0a84d2d0da52a0584795331f5cb34c6cd3dc64758ef17f4a33"
+    },
+    {
+      "path": "brand/huaidj/huaidj_transparent_256.png",
+      "bytes": 1398,
+      "sha256": "1edadc025fe00be80166a02f99b59bac76a10de91b18aa6ee4e0efb94bfb3539"
+    },
+    {
+      "path": "brand/huaidj/huaidj_transparent_32.png",
+      "bytes": 326,
+      "sha256": "51ae4e4fe4d448221d27e84c9933d53113c4714eb50c0c03b180eb1118888a34"
+    },
+    {
+      "path": "brand/huaidj/huaidj_transparent_48.png",
+      "bytes": 464,
+      "sha256": "6c4e74e37738fb6aeb55bab68650580f60396b2e14ed5ddbe8ff8129af854db8"
+    },
+    {
+      "path": "brand/huaidj/huaidj_transparent_64.png",
+      "bytes": 487,
+      "sha256": "b9ee7cdde786833e624e803e4204d2e92e41ae1bce31f5729d802bfce9fb8c9f"
+    },
+    {
+      "path": "brand/huaidj/huaidj_white.svg",
+      "bytes": 514,
+      "sha256": "cf42cc2756cac386b4033eb2c130cfc47d4cb16abec79542457f24a4bb82d89b"
+    },
+    {
+      "path": "brand/huaidj/huaidj_white_1024.png",
+      "bytes": 7996,
+      "sha256": "5883831cc3444a50ebe82b65a844d3d6d8bbc7e2fc60976720415b6740a0a011"
+    },
+    {
+      "path": "brand/lockups/atlas_lockup_black.png",
+      "bytes": 24433,
+      "sha256": "f7cb6183b5c6a48bdc8ec4b670e80428b0b14ca9565969e1c51dbae2bfb28aed"
+    },
+    {
+      "path": "brand/lockups/atlas_lockup_black_outlined.svg",
+      "bytes": 7678,
+      "sha256": "e37ca1077a2161f1350089166afb4a26059e6a771d86f628de043946ac988fb4"
+    },
+    {
+      "path": "brand/lockups/atlas_lockup_black_text.svg",
+      "bytes": 600,
+      "sha256": "2b2af80787ebfdb1a73a99bf41eb73b6056f527f3426edaa013033c71ad1b089"
+    },
+    {
+      "path": "brand/lockups/atlas_lockup_green.png",
+      "bytes": 23939,
+      "sha256": "2923877e02bc205ec1eab8347c2f536ac6aad06e4490d1b338199aecde6ebd8a"
+    },
+    {
+      "path": "brand/lockups/atlas_lockup_green_outlined.svg",
+      "bytes": 7678,
+      "sha256": "e6c124eaf3a9c1246daa279c67186e80a409f357699c36f63f60ec6a49dbc4e3"
+    },
+    {
+      "path": "brand/lockups/atlas_lockup_green_text.svg",
+      "bytes": 600,
+      "sha256": "cd7573f0db7fd8a423e15f0002a3e53890b5ae11dd394d2d9e0ad81c5e12e9f9"
+    },
+    {
+      "path": "brand/lockups/atlas_lockup_white.png",
+      "bytes": 17898,
+      "sha256": "8762e7fe35992f83cd213d2bb3e528149d5504b90d310b99cbc43ae49f8c798b"
+    },
+    {
+      "path": "brand/lockups/atlas_lockup_white_outlined.svg",
+      "bytes": 7678,
+      "sha256": "86524993e8594c4c73496c1762f051c4db9024215d2fbce600c11e130e653b6f"
+    },
+    {
+      "path": "brand/lockups/atlas_lockup_white_text.svg",
+      "bytes": 600,
+      "sha256": "e13480c207d5fe8b63a18f841e7fd943e779ac97e3c8e73d5c5ba1c48131da8d"
+    },
+    {
+      "path": "brand/lockups/huaidj_lockup_black.png",
+      "bytes": 11573,
+      "sha256": "1355623fae326623e310fcfd676f905f3419212a6f096c35bc89be96409b8a08"
+    },
+    {
+      "path": "brand/lockups/huaidj_lockup_black_outlined.svg",
+      "bytes": 3138,
+      "sha256": "c222e269624c89de1762ccfda39a2750361c19e3c8b8944a7910dfdf29d63713"
+    },
+    {
+      "path": "brand/lockups/huaidj_lockup_black_text.svg",
+      "bytes": 550,
+      "sha256": "07ecebb7a57e3dc7901e47bdc347f0a770f205863d9beedabd76fd76e2a34601"
+    },
+    {
+      "path": "brand/lockups/huaidj_lockup_green.png",
+      "bytes": 11395,
+      "sha256": "31cd2cc8c2d7a49ad43f077a2e7d0358ddc19d086e7a41ac1cfbec0add9cd147"
+    },
+    {
+      "path": "brand/lockups/huaidj_lockup_green_outlined.svg",
+      "bytes": 3138,
+      "sha256": "95d7cc03edd36e5d63553bc8b48ddf64317f714260786e551382a59a2844e43a"
+    },
+    {
+      "path": "brand/lockups/huaidj_lockup_green_outlined_out.svg",
+      "bytes": 3586,
+      "sha256": "87a69c2ff60f5abd2716ae43e138bea5dbb92216c11a27cb930e51c45ac19a0a"
+    },
+    {
+      "path": "brand/lockups/huaidj_lockup_green_text.svg",
+      "bytes": 550,
+      "sha256": "723d8f163391dae102845aee9c03614c57f161645d096105746c6e634892dd36"
+    },
+    {
+      "path": "brand/lockups/huaidj_lockup_white.png",
+      "bytes": 9048,
+      "sha256": "3d0775f5c5d08efa1e3097ea252e0f9a1d259b6c1b1968a9ba77a0d16c6cc3b4"
+    },
+    {
+      "path": "brand/lockups/huaidj_lockup_white_outlined.svg",
+      "bytes": 3138,
+      "sha256": "77bd0dda6ed230997ae075d15e15a812acc74a9ba4c93a9f89ad0506895a6cc3"
+    },
+    {
+      "path": "brand/lockups/huaidj_lockup_white_text.svg",
+      "bytes": 550,
+      "sha256": "e46d4b737f4a04f6fb8a08e61bffd36c72bb55ab65e085c718fc0aa1c259c766"
+    },
+    {
+      "path": "brand/lockups/toolbox_lockup_black.png",
+      "bytes": 21634,
+      "sha256": "582f4d125df706fd86c8edfaf911c05c2525bd517d549dc7df1f45c29635da0f"
+    },
+    {
+      "path": "brand/lockups/toolbox_lockup_black_outlined.svg",
+      "bytes": 6760,
+      "sha256": "06b7daf39b296141f2756bae8373c3f2f0ca5bbfdf53eb75358faebb1ebd6eb2"
+    },
+    {
+      "path": "brand/lockups/toolbox_lockup_black_text.svg",
+      "bytes": 643,
+      "sha256": "f9458e2eb65760fb117c25f641f72b1a32cd4913e9b2a0514fb380320d8faefa"
+    },
+    {
+      "path": "brand/lockups/toolbox_lockup_green.png",
+      "bytes": 21073,
+      "sha256": "9c4041e86d54a712ba093ac26a7e7b6732088132cbfd800ad8fce0c226ba6440"
+    },
+    {
+      "path": "brand/lockups/toolbox_lockup_green_outlined.svg",
+      "bytes": 6760,
+      "sha256": "c1f7bade19f8c1cbbd28cd95eb98dcaf0f18dde866faa57eb6a1831ed486bfd5"
+    },
+    {
+      "path": "brand/lockups/toolbox_lockup_green_text.svg",
+      "bytes": 643,
+      "sha256": "7dc3d235bbd2d4aca5614a1edbc0b55c8b2d9101679d25de48510141bb1a697c"
+    },
+    {
+      "path": "brand/lockups/toolbox_lockup_white.png",
+      "bytes": 15950,
+      "sha256": "c52766c8cb2e709c73c0f4ebfa88544aff4fcad8d1a0dab49906b1b82bc44fe8"
+    },
+    {
+      "path": "brand/lockups/toolbox_lockup_white_outlined.svg",
+      "bytes": 6760,
+      "sha256": "2cf7c9d6ec13b7425f1565d291cd72fe0e9e9c7db8f7d5605e94b2332bbfb2dd"
+    },
+    {
+      "path": "brand/lockups/toolbox_lockup_white_text.svg",
+      "bytes": 643,
+      "sha256": "7326fb9a769809847bbdddd8b5d8c41a7fdb4ace64d333cd4ad1115ba863d776"
+    },
+    {
+      "path": "brand/quality_checks.json",
+      "bytes": 573,
+      "sha256": "3221b65d9a864f5eee3c830552616a7c5e6982707d6a39ded1d8148abbf9b112"
+    },
+    {
+      "path": "brand/toolbox/toolbox.ico",
+      "bytes": 4012,
+      "sha256": "38ce73a32514cfb8cf8be6a54e8c6ff01ded11acddc9d91ab837f5968cadf327"
+    },
+    {
+      "path": "brand/toolbox/toolbox_app.svg",
+      "bytes": 639,
+      "sha256": "ce96d3a74e5e53d57ef67844e9472db4434f53531f149adc4456a18ac5ce89fd"
+    },
+    {
+      "path": "brand/toolbox/toolbox_app_1024.png",
+      "bytes": 7639,
+      "sha256": "5b1b12b682675a09715d8a87719c5f74e05a0f3385a9b28ebbe398f06875572f"
+    },
+    {
+      "path": "brand/toolbox/toolbox_app_128.png",
+      "bytes": 736,
+      "sha256": "435d49647996f5ec5c27bfda9c8f57314971769fb91543d92910d7ecb67f76f3"
+    },
+    {
+      "path": "brand/toolbox/toolbox_app_16.png",
+      "bytes": 283,
+      "sha256": "6f9573073f8f6105ad6ead89db890991a16cf7d39c68d25f6d16bc0793d93850"
+    },
+    {
+      "path": "brand/toolbox/toolbox_app_20.png",
+      "bytes": 448,
+      "sha256": "9bb26a5c11124624acac409958b6b4f3fc6ca79462e3c9c01293adff898febd8"
+    },
+    {
+      "path": "brand/toolbox/toolbox_app_24.png",
+      "bytes": 382,
+      "sha256": "2e685de0c15909b18ec7fc3dcf0faf106438d42858509c3497aa195f5340c2d0"
+    },
+    {
+      "path": "brand/toolbox/toolbox_app_256.png",
+      "bytes": 1334,
+      "sha256": "42d7803b4150f1075ca9da72da0181f3cea34b8a6e7fd05edf43bb92c6b17130"
+    },
+    {
+      "path": "brand/toolbox/toolbox_app_32.png",
+      "bytes": 317,
+      "sha256": "6f46a5bb4c7b5a13144b3b129e1c6cc0c837dec18bd102ee297ae4c96bae783c"
+    },
+    {
+      "path": "brand/toolbox/toolbox_app_48.png",
+      "bytes": 422,
+      "sha256": "e13953870c9f202cbc993b5bdd8114b22337eebfc4eb9844705032ae04b25186"
+    },
+    {
+      "path": "brand/toolbox/toolbox_app_64.png",
+      "bytes": 470,
+      "sha256": "ca189f6fb2c76dc9c7977f4380343788c0f6f496759cc273e940055cb88d6aed"
+    },
+    {
+      "path": "brand/toolbox/toolbox_black.svg",
+      "bytes": 594,
+      "sha256": "35fc1edf69986d5563fd21a4d39b9553041d0c7a08e1ac8c71c15c80819025f2"
+    },
+    {
+      "path": "brand/toolbox/toolbox_black_1024.png",
+      "bytes": 7591,
+      "sha256": "f76de10fc524ad87431194e1434f074d7ca8c949098939e122dcd5e534ea6e8b"
+    },
+    {
+      "path": "brand/toolbox/toolbox_green.svg",
+      "bytes": 594,
+      "sha256": "7161b7a6069e7d937f52f75f0ddae52031c61d3fccddafff8f63a8435406c399"
+    },
+    {
+      "path": "brand/toolbox/toolbox_green_1024.png",
+      "bytes": 7588,
+      "sha256": "a78ed64e35d1f00dd2216397791948edad354855925feac0a9d4b1cc929eb773"
+    },
+    {
+      "path": "brand/toolbox/toolbox_transparent_128.png",
+      "bytes": 696,
+      "sha256": "7102833c4527a85fb933e5de287d2961f4b08ab141b3193ff0cce228ed4caa89"
+    },
+    {
+      "path": "brand/toolbox/toolbox_transparent_16.png",
+      "bytes": 268,
+      "sha256": "ed4eee95b161e01ea9b4ea529b8204412c07f162e9d40ae10c22bc54823ee980"
+    },
+    {
+      "path": "brand/toolbox/toolbox_transparent_20.png",
+      "bytes": 403,
+      "sha256": "80e1d8dbef4547614bed36195482172d22c2a104879060c8c3c513d55854db64"
+    },
+    {
+      "path": "brand/toolbox/toolbox_transparent_24.png",
+      "bytes": 341,
+      "sha256": "7fb7f8f6d56b95af79f3dfa971327ff33df6c76d1131e5e82a241b682e2eca2b"
+    },
+    {
+      "path": "brand/toolbox/toolbox_transparent_256.png",
+      "bytes": 1291,
+      "sha256": "badfcfda4d6740e9a0733d37d670aa4b975ae7cc735997feedd35ec5ebddf1d3"
+    },
+    {
+      "path": "brand/toolbox/toolbox_transparent_32.png",
+      "bytes": 298,
+      "sha256": "fc59c7ba59c8624980e4e416d934f5440806166ab0bc359f65d4222069a78b4a"
+    },
+    {
+      "path": "brand/toolbox/toolbox_transparent_48.png",
+      "bytes": 399,
+      "sha256": "984fb43c890636c82788d39f541ba95f9d5b24f80c1be5b859c0cfa628203a40"
+    },
+    {
+      "path": "brand/toolbox/toolbox_transparent_64.png",
+      "bytes": 438,
+      "sha256": "03615a710584f22a51872d430a901da11d8ad0527dfeef81fb3fed2706028c73"
+    },
+    {
+      "path": "brand/toolbox/toolbox_white.svg",
+      "bytes": 594,
+      "sha256": "66e599f82eff801581ef6139c84188937a294484464cecc16a4606f02e02125c"
+    },
+    {
+      "path": "brand/toolbox/toolbox_white_1024.png",
+      "bytes": 7770,
+      "sha256": "0a312a47cd9caa0731df82b7af9f3931e9da25ed92b4adb1dfa0b43d276c26ab"
+    },
+    {
+      "path": "previews/brand_comparison.png",
+      "bytes": 137102,
+      "sha256": "330b0d1cb0e45765d0352842fd39d8599e582fa2ed332ce88dbb518c49b2e5f8"
+    },
+    {
+      "path": "previews/brand_comparison.svg",
+      "bytes": 10658,
+      "sha256": "0381272ea59ef794868d042d4beb79aa3d1d492075deb5273ccd5e103f01899b"
+    },
+    {
+      "path": "previews/brand_pixel_checks.png",
+      "bytes": 47610,
+      "sha256": "0058e42ac699f6f377225cd63216d9f67e314162c498a74fe8ffa5dfc79c840e"
+    }
+  ],
+  "typography": {
+    "family": "Noto Sans CJK SC",
+    "license": "SIL OFL 1.1",
+    "font_binaries_included": false,
+    "outline_variants_verified": true
+  }
+}

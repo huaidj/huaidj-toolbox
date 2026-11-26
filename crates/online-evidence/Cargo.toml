@@ -1,0 +1,25 @@
+[package]
+name = "huaidj-online-evidence"
+version = "0.1.0"
+edition = "2021"
+license.workspace = true
+publish = false
+
+[build-dependencies]
+huaidj-app-icon-resources = { path = "../huaidj-app-icon-resources" }
+
+[dependencies]
+anyhow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+huaidj-audio-prepare = { path = "../audio-prepare" }
+huaidj-identity-cover = { path = "../identity-cover" }
+huaidj-style-classifier = { path = "../style-classifier" }
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "=0.61.2", features = ["Win32_Foundation", "Win32_Networking_WinHttp"] }
+
+[[bin]]
+name = "HuaiDJEvidence"
+path = "src/main.rs"

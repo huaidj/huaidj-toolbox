@@ -1,0 +1,16 @@
+[package]
+license.workspace = true
+name = "huaidj-audio-prepare"
+version = "0.5.12-encrypted-quality.1"
+edition = "2021"
+publish = false
+[dependencies]
+huaidj-conversion-core = { path = "../conversion-core" }
+huaidj-cover-workflow = { path = "../cover-workflow" }
+huaidj-conversion-outcome = { path = "../conversion-outcome" }
+huaidj-identity-cover = { path = "../identity-cover" }
+huaidj-comment-blocks = { path = "../comment-blocks" }
+huaidj-mp3-frames = { path = "../mp3-frames" }
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true

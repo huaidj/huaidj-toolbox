@@ -1,0 +1,31 @@
+坏DJ工具箱
+Copyright (C) 2026 ownlight6
+Copyright (C) 2026 坏DJ工具箱 contributors, for their respective contributions
+
+坏DJ工具箱-owned code and documentation in this checkout are licensed under the
+GNU General Public License, version 3 or, at your option, any later version
+(SPDX-License-Identifier: GPL-3.0-or-later). See LICENSE for the full terms.
+This software is provided without warranty as described in that license.
+
+Third-party material retains its own copyrights and licenses. This notice
+does not transfer ownership of that material or replace its license terms.
+See THIRD_PARTY_NOTICES.md, THIRD_PARTY_DEPENDENCIES.json,
+THIRD_PARTY_LICENSES.txt and LICENSES/ for attribution and exact notices.
+
+The NCM reader is adapted from ncmdump-go v1.7.5, Copyright (c) 2018-present
+TaurusXin and contributors (MIT). Public Rekordbox format handling uses
+pyrekordbox-derived knowledge, Copyright (c) 2022-2025 Dylan Jones (MIT).
+The native PCM scanner adapts rekord-ripper code, Copyright (c) 2026 Jack
+Hogan (MIT OR Apache-2.0); the historical fork also declares GPL-3.0-or-later.
+Original notices and the historical declaration difference are preserved.
+
+Rekordbox, Windows, WebView2 and third-party service/product names are their
+respective owners' trademarks. 坏DJ工具箱 does not claim their endorsement.
+Music, album artwork, user databases, credentials and downloaded provider
+content are not licensed by 坏DJ工具箱's code license.
+
+Encrypted audio decoding reuses the existing dj-audio-bridge library, including
+ownlight6/qmc-decoder (GPL-3.0-or-later), Lin-M11/MusicUnlock (MIT), and
+Aaron-gx/KGG-Decryptor (MIT). Exact original notices and recorded revisions are
+preserved under third_party/dj-audio-bridge/licenses/ and docs/. See
+THIRD_PARTY_NOTICES.md; these attributions do not license music content.

@@ -1,0 +1,54 @@
+[package]
+name = "huaidj-dj-tools"
+version = "0.1.7-curation.5"
+edition = "2021"
+license = "GPL-3.0-or-later"
+publish = false
+
+[[bin]]
+name = "HuaiDJAudioPrepare"
+path = "src/prepare.rs"
+[[bin]]
+name = "HuaiDJLibraryOrganize"
+path = "src/organize.rs"
+[[bin]]
+name = "HuaiDJLibraryHealth"
+path = "src/health.rs"
+# One window that lists every capability in a left column. It reuses the same
+# crate, UI and backend; it does not replace or rewrite the three tools above.
+[[bin]]
+name = "HuaiDJToolbox"
+path = "src/toolbox.rs"
+
+[dependencies]
+huaidj-library-inventory = { path = "../../crates/library-inventory" }
+serde.workspace = true
+serde_json.workspace = true
+base64.workspace = true
+huaidj-prepare-cli = { path = "../prepare-cli" }
+# 只读复用：rekordbox 进程状态（闭库/仅后台服务/主程序在跑/状态不明）。
+# 写库前的红绿灯用它，且只调用只读分类，不结束任何进程。
+huaidj-rekordbox-scope = { path = "../../crates/rekordbox-scope" }
+huaidj-conversion-outcome = { path = "../../crates/conversion-outcome" }
+huaidj-identity-cover = { path = "../../crates/identity-cover" }
+huaidj-batch-workflow = { path = "../../crates/batch-workflow" }
+huaidj-audio-prepare = { path = "../../crates/audio-prepare" }
+huaidj-conversion-core = { path = "../../crates/conversion-core" }
+huaidj-style-classifier = { path = "../../crates/style-classifier" }
+# 只读复用：更新地基（版本比较 / 清单解析 / 签名与哈希校验）。统一入口的
+# 「关于」页只调用它的 check（不下载、不安装、绝不静默更新）。
+huaidj-update-core = { path = "../../crates/update-core" }
+# 只读复用：自动只读发现（注册表白名单键 / 平台配置 / rekordbox 配置 / 盘根
+# 固定名称有限探测）。统一入口的「自动找出各平台的下载文件夹」只调用它的
+# scan（不预选、不改注册表、不写曲库），不复制它的探测逻辑。
+huaidj-source-discovery = { path = "../../crates/source-discovery" }
+
+[build-dependencies]
+base64.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+huaidj-app-icon-resources = { path = "../../crates/huaidj-app-icon-resources" }
+
+[target.'cfg(windows)'.dependencies]
+wry = { version = "=0.57.0", default-features = false, features = ["os-webview"] }
+windows-sys = { version = "=0.61.2", features = ["Win32_Foundation", "Win32_System_Com", "Win32_System_LibraryLoader", "Win32_Graphics_Gdi", "Win32_UI_Controls_Dialogs", "Win32_UI_WindowsAndMessaging", "Win32_UI_HiDpi", "Win32_UI_Shell", "Win32_UI_Shell_Common"] }

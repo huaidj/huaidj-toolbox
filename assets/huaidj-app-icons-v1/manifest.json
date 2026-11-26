@@ -1,0 +1,1159 @@
+{
+ "schema": "mixtape.huaidj-app-icons.v1",
+ "package": "assets/huaidj-app-icons-v1",
+ "source_package": "assets/huaidj-icons-v1",
+ "source_package_version": "1.0.0",
+ "frames": [
+  16,
+  20,
+  24,
+  32,
+  48,
+  64,
+  128,
+  256
+ ],
+ "frame_encoding": "PNG",
+ "plate_color": "#080A08",
+ "glyph_color": "#B6FF3B",
+ "glyph_footprint": 0.75,
+ "generator": "assets/huaidj-app-icons-v1/tools/generate_app_icons.py (Chromium raster + hand-written ICO container)",
+ "icons": [
+  {
+   "bin": "HuaiDJToolbox",
+   "crate": "apps/dj-tools",
+   "icon_id": "brand-toolbox",
+   "rationale_zh": "统一入口 = 工具箱品牌标记；直接使用交付 brand/toolbox/toolbox.ico（8 帧 16–256，深底 #080A08 + 绿标 #B6FF3B）。",
+   "ico": "assets/huaidj-app-icons-v1/ico/HuaiDJToolbox.ico",
+   "ico_sha256": "38ce73a32514cfb8cf8be6a54e8c6ff01ded11acddc9d91ab837f5968cadf327",
+   "ico_bytes": 4012,
+   "frames": [
+    {
+     "size": 16,
+     "sha256": "497cdfdbd097475116ad973004ab4ed98cf9c6558bb827cf9bf011475ea5036c",
+     "bytes": 225
+    },
+    {
+     "size": 20,
+     "sha256": "76a92050980777007d65e736aae695713594f7a3163b4dc1fe5f002c8fb90e8b",
+     "bytes": 390
+    },
+    {
+     "size": 24,
+     "sha256": "99f2e084f25c11fd2595752103101ac5385ac241d6e46fb1b8cdcb1e53e8d474",
+     "bytes": 324
+    },
+    {
+     "size": 32,
+     "sha256": "64dc8e8df3da32a5166f09699b7cf4d3da1d4ba24475c9a20523d862d9de89c4",
+     "bytes": 252
+    },
+    {
+     "size": 48,
+     "sha256": "132f803d867d2baeaf870cb21ae73d90f0adb51b83e57dab8c828d1c9a63d571",
+     "bytes": 364
+    },
+    {
+     "size": 64,
+     "sha256": "6efa35409b489cded3f2dd95e5a3211a3329ace97cee44422319cf96548e6d99",
+     "bytes": 400
+    },
+    {
+     "size": 128,
+     "sha256": "9b5400aa030f2c8ba3ee769b4a362b96dba4ceb2a3073635fa7b6a0621065a3a",
+     "bytes": 662
+    },
+    {
+     "size": 256,
+     "sha256": "eaad1141a305f2e77f5ba9a0f17ca7b063dfc71a199ea13ac683d3fe8e6ae566",
+     "bytes": 1261
+    }
+   ],
+   "source": {
+    "kind": "delivered_brand_icon",
+    "file": "assets/huaidj-icons-v1/brand/toolbox/toolbox.ico",
+    "sha256": "38ce73a32514cfb8cf8be6a54e8c6ff01ded11acddc9d91ab837f5968cadf327"
+   }
+  },
+  {
+   "bin": "HuaiDJAudioPrepare",
+   "crate": "apps/dj-tools",
+   "icon_id": "convert",
+   "rationale_zh": "「音频准备」窗口的主任务是转换音乐（卡片 convert）；图标族里 convert = 音频转换。",
+   "ico": "assets/huaidj-app-icons-v1/ico/HuaiDJAudioPrepare.ico",
+   "ico_sha256": "36647582ce409ed7a4b12e6486b42e75c0d737b13447ad10ada6feb1ff877a19",
+   "ico_bytes": 8967,
+   "frames": [
+    {
+     "size": 16,
+     "sha256": "f799372295db9d0c33fc739d2a352bbd43c52662ff7300a8905d8a2ada6a978b",
+     "bytes": 382
+    },
+    {
+     "size": 20,
+     "sha256": "66861e2ab4b1d93d0c4dda7473ba755617c76e3cbc05e3a91c3150c50589badd",
+     "bytes": 378
+    },
+    {
+     "size": 24,
+     "sha256": "1417a0ddf2a4b95d714a0685f6237bced828d6dd68a5095a6b3f3adbe866a96c",
+     "bytes": 414
+    },
+    {
+     "size": 32,
+     "sha256": "12f69115aa0ab04a4de3a248a9bfaf0a6598bb428a2e0742caf567e3ce09f248",
+     "bytes": 492
+    },
+    {
+     "size": 48,
+     "sha256": "f0f3914fad7e917216c8af65487054d8dfa6a23b42aba8533f845d1f3b269bcd",
+     "bytes": 627
+    },
+    {
+     "size": 64,
+     "sha256": "327ce6832a482c64a6bca2c2c2748aab349776e4d01eea14b838b8e85102beb4",
+     "bytes": 745
+    },
+    {
+     "size": 128,
+     "sha256": "ed89346082253a3509293c1ceda4afc76d2dcbf04fad357591aa45ae7076ea3f",
+     "bytes": 1651
+    },
+    {
+     "size": 256,
+     "sha256": "8d11a7e30c9eea71bc02826337b25f5e6137d76ab92163ac3e359dcf72d4bffc",
+     "bytes": 4144
+    }
+   ],
+   "source": {
+    "kind": "delivered_glyph_on_delivered_plate",
+    "glyph_id": "convert",
+    "file": "assets/huaidj-icons-v1/interface/svg/selected/convert.svg",
+    "sha256": "40ecc7f63ce58b88301b150100d4f28ce7c8dc1fa5a23a714413616c440956a5",
+    "plate": "#080A08",
+    "glyph_color": "#B6FF3B",
+    "footprint": 0.75
+   }
+  },
+  {
+   "bin": "HuaiDJLibraryOrganize",
+   "crate": "apps/dj-tools",
+   "icon_id": "tag",
+   "rationale_zh": "「曲库整理」窗口主任务是标签与风格（卡片 tag）；图标族里 tag = 标签 / 整理。",
+   "ico": "assets/huaidj-app-icons-v1/ico/HuaiDJLibraryOrganize.ico",
+   "ico_sha256": "24db1b600e8a5549e7c0652f88e23b8982fbb82d25c4ede355f6ea7c8c35a53d",
+   "ico_bytes": 10093,
+   "frames": [
+    {
+     "size": 16,
+     "sha256": "ad254f926da32dc6db7536761ad241691e415691187d98c1b00456afcbb0db7b",
+     "bytes": 383
+    },
+    {
+     "size": 20,
+     "sha256": "11e474ba07923fbbb9bc685e405271d10a5147469d0a0f05d21e1931393fbce4",
+     "bytes": 404
+    },
+    {
+     "size": 24,
+     "sha256": "6d92257c1f373a53f9f4f43657a699d9d1e4811ebf0f6b86af0b838765642d9b",
+     "bytes": 430
+    },
+    {
+     "size": 32,
+     "sha256": "979f4eff21fd9cee24ff5bd246c771d1451eb43ed39804c7e28a3163e5735001",
+     "bytes": 521
+    },
+    {
+     "size": 48,
+     "sha256": "a37044d052a82a9fafef5e46b339d4dda950eeab117a9730f64e5ec007a17154",
+     "bytes": 726
+    },
+    {
+     "size": 64,
+     "sha256": "b4b73f963bdab192cda9bc128a33688899b6946ecc23ff95b4b005441756a380",
+     "bytes": 920
+    },
+    {
+     "size": 128,
+     "sha256": "69c33f409fec5a1b27b9db02ff4907d45eb5877f8d596b2c08ac952503f371cf",
+     "bytes": 1884
+    },
+    {
+     "size": 256,
+     "sha256": "9a00f581dd427f22378f113da3db6c9777141938a5f68cd8e5cb200a9c40a73c",
+     "bytes": 4691
+    }
+   ],
+   "source": {
+    "kind": "delivered_glyph_on_delivered_plate",
+    "glyph_id": "tag",
+    "file": "assets/huaidj-icons-v1/interface/svg/selected/tag.svg",
+    "sha256": "30fdd9e8437b742a1dcf23113cb8f84935960e1a6ebee637d8667077654d3ea4",
+    "plate": "#080A08",
+    "glyph_color": "#B6FF3B",
+    "footprint": 0.75
+   }
+  },
+  {
+   "bin": "HuaiDJLibraryHealth",
+   "crate": "apps/dj-tools",
+   "icon_id": "scan-quality",
+   "rationale_zh": "「曲库体检」窗口主任务是曲库体检（卡片 scan-quality）；图标族里 scan-quality = 扫描音质。",
+   "ico": "assets/huaidj-app-icons-v1/ico/HuaiDJLibraryHealth.ico",
+   "ico_sha256": "06f3772dc16d9be6aa4131e031d9edf32868ae08a5eb42c3ca6545dd7a1ba2f6",
+   "ico_bytes": 9954,
+   "frames": [
+    {
+     "size": 16,
+     "sha256": "071342ab3135ede8a3a3ae13689ef3f878f6a5677a97b78b89aac427b91c3329",
+     "bytes": 415
+    },
+    {
+     "size": 20,
+     "sha256": "63297b168681f83d729dba56a26c6e0566d84b2d731166bec9d0fcb4bce69dbd",
+     "bytes": 424
+    },
+    {
+     "size": 24,
+     "sha256": "883a29c1bcd4d1eb2c5e9d814ea058b8f429c329f38c43e39999c49f52dbdd2c",
+     "bytes": 471
+    },
+    {
+     "size": 32,
+     "sha256": "3fc7222ed14a805b79d3f1db385f335d915de13776e4c443590bfcc87fbcff31",
+     "bytes": 521
+    },
+    {
+     "size": 48,
+     "sha256": "58b509f289025b1c38969f4ce3e90578b058a3587f854e7877579444fd211759",
+     "bytes": 759
+    },
+    {
+     "size": 64,
+     "sha256": "54f29380b9b1f6bdbbcd37f879a1e7b79a2f51295e3a3c6ae07dcd10d72ac47d",
+     "bytes": 921
+    },
+    {
+     "size": 128,
+     "sha256": "c4caf3adf7f596d5dd472bd60e82fdcbecfa86355c43f196643f16830f3abb3a",
+     "bytes": 1789
+    },
+    {
+     "size": 256,
+     "sha256": "92d64c73fe30254a2e090065dc65717b016a67983aaf42d2cb9972b7c4304464",
+     "bytes": 4520
+    }
+   ],
+   "source": {
+    "kind": "delivered_glyph_on_delivered_plate",
+    "glyph_id": "scan-quality",
+    "file": "assets/huaidj-icons-v1/interface/svg/selected/scan-quality.svg",
+    "sha256": "bf2463225acafd25a7f4cfd3e0a2d43190af05ae406dffb72beb841429bacaa2",
+    "plate": "#080A08",
+    "glyph_color": "#B6FF3B",
+    "footprint": 0.75
+   }
+  },
+  {
+   "bin": "HuaiDJAudioCheck",
+   "crate": "crates/audio-check-native",
+   "icon_id": "waveform",
+   "rationale_zh": "音质检查引擎：逐样本读 PCM 检查（本地 AI 试点与全盘扫描）；图标族里 waveform = 音质检测，与「检查音质」入口一致。",
+   "ico": "assets/huaidj-app-icons-v1/ico/HuaiDJAudioCheck.ico",
+   "ico_sha256": "d172a359b3e59215a54604e864aa3df9884ec9a766d4e1cf9bf1fa5ebcf6758a",
+   "ico_bytes": 8011,
+   "frames": [
+    {
+     "size": 16,
+     "sha256": "b75a59695663778fac151cb794d7f23a28b69c78da3ac416839032bbeed450e8",
+     "bytes": 292
+    },
+    {
+     "size": 20,
+     "sha256": "8b2cce6db0a0e9a1fa2cd64c0e3d39b196f188cc70190bd347a9a54189dac7e9",
+     "bytes": 330
+    },
+    {
+     "size": 24,
+     "sha256": "2c4907fe030a42d463a3dae33204b3e3abe393fee755d4c702691b23b8912912",
+     "bytes": 369
+    },
+    {
+     "size": 32,
+     "sha256": "91eaaf2ca7e710e2b787771e6620667e390bc4ad94d2e1c4b14ac92c062cecdd",
+     "bytes": 399
+    },
+    {
+     "size": 48,
+     "sha256": "9383e83515eb1733112eeab0e9400f163a9c6cd5d4287b623c47cf4e47ad59f2",
+     "bytes": 568
+    },
+    {
+     "size": 64,
+     "sha256": "afd208d9654e12042a217855aaf759c354409d695605f48e4bbebe6a7d2f51a8",
+     "bytes": 677
+    },
+    {
+     "size": 128,
+     "sha256": "3aa92cc7004bc18b84252724c8053af06474ef6f5640c94139b1a05e1820086e",
+     "bytes": 1458
+    },
+    {
+     "size": 256,
+     "sha256": "041a86ff9ced721f387bea1de56a620753a9344d34e1481659ef4ad043ef42b4",
+     "bytes": 3784
+    }
+   ],
+   "source": {
+    "kind": "delivered_glyph_on_delivered_plate",
+    "glyph_id": "waveform",
+    "file": "assets/huaidj-icons-v1/interface/svg/selected/waveform.svg",
+    "sha256": "c742884779ae8feda63c5f8785da3dc495d42864ee0914447ce9237753680ef7",
+    "plate": "#080A08",
+    "glyph_color": "#B6FF3B",
+    "footprint": 0.75
+   }
+  },
+  {
+   "bin": "HuaiDJForensics",
+   "crate": "crates/quality-forensics",
+   "icon_id": "scan",
+   "rationale_zh": "音质取证：频谱/位深/时域扫描出证据；图标族里 scan = 扫描（曲库体检组图标）。",
+   "ico": "assets/huaidj-app-icons-v1/ico/HuaiDJForensics.ico",
+   "ico_sha256": "9634cc8122925f7b88dbab1d19bed2b415447796a1999560e2edd714e5e34f8e",
+   "ico_bytes": 9196,
+   "frames": [
+    {
+     "size": 16,
+     "sha256": "08be9a6d00bf16ced1c4ca9b1993e760556d72e1733007e7999cfb74932f0081",
+     "bytes": 398
+    },
+    {
+     "size": 20,
+     "sha256": "91a68690aa9908ed230003d62fa82c09792f498b40da37348cd52cade48b031e",
+     "bytes": 397
+    },
+    {
+     "size": 24,
+     "sha256": "50b1d6a623e3b15346159a56b74d5529c1f35c1e0ad87f96783e2d71749cedc5",
+     "bytes": 413
+    },
+    {
+     "size": 32,
+     "sha256": "939ecd18f933dbde71f57dafea8e664c68ff3ca70516a107bd6b093282791e7e",
+     "bytes": 494
+    },
+    {
+     "size": 48,
+     "sha256": "ccaddb0b6d1cbba0f19327141ca7f5213ce6b6d3f7ee1e4596e74a54492c035a",
+     "bytes": 706
+    },
+    {
+     "size": 64,
+     "sha256": "3b8d2dceb76014dcfcbf6a055029b687919968725854a6788088cdf4cee923f0",
+     "bytes": 829
+    },
+    {
+     "size": 128,
+     "sha256": "cf65f9fca1af29fe59237ee985a2f6cc8df83fb2a9c1b8ccb101ff76a3045759",
+     "bytes": 1656
+    },
+    {
+     "size": 256,
+     "sha256": "5b6151bc1380bdf7ebae0604a52d1c10bb8f09ac32ccd57d82e709fa4762038e",
+     "bytes": 4169
+    }
+   ],
+   "source": {
+    "kind": "delivered_glyph_on_delivered_plate",
+    "glyph_id": "scan",
+    "file": "assets/huaidj-icons-v1/interface/svg/selected/scan.svg",
+    "sha256": "212fbdbc8a502b31c82d819c07aa037aa4c7c857aee77eb6698cc8d1256c0dd9",
+    "plate": "#080A08",
+    "glyph_color": "#B6FF3B",
+    "footprint": 0.75
+   }
+  },
+  {
+   "bin": "HuaiDJBeatgrid",
+   "crate": "crates/beatgrid",
+   "icon_id": "clock",
+   "rationale_zh": "Beatgrid/ANLZ：BPM 与拍位网格（时间轴上的节拍参考）；图标族里 clock = 时间。",
+   "ico": "assets/huaidj-app-icons-v1/ico/HuaiDJBeatgrid.ico",
+   "ico_sha256": "4a6b0099cd2e69369fe76445b452ac4abccf8f4e5aacf2d2bc9a501959ed2466",
+   "ico_bytes": 16706,
+   "frames": [
+    {
+     "size": 16,
+     "sha256": "3f55f424f485b3c73edcda3fd035d8f465bd0ba6644d4900a3c4e3bc717c3fed",
+     "bytes": 415
+    },
+    {
+     "size": 20,
+     "sha256": "37b99fb216f71ac5592ebd44cfdd2998ac618e349c07b43a7f565fb61e9ba231",
+     "bytes": 496
+    },
+    {
+     "size": 24,
+     "sha256": "94af0314d252ce3e55f975aaf9fd55e7a50bf2244bd58240e58fff4d50ee417b",
+     "bytes": 595
+    },
+    {
+     "size": 32,
+     "sha256": "adcce7fe1036ffc212ede48a59e6065b4f85808d6a57003984a2e42899b90d77",
+     "bytes": 783
+    },
+    {
+     "size": 48,
+     "sha256": "5da05eca42ea7ef1ad3ca222214f950bba6b12ac28ac0e95f71c869ef85385af",
+     "bytes": 1174
+    },
+    {
+     "size": 64,
+     "sha256": "99280375e5998861c4acfb0ec93d6648fac242a5538b90b071b90be6d54a0625",
+     "bytes": 1651
+    },
+    {
+     "size": 128,
+     "sha256": "58fae674b3a5d056654b6d6233bfac6009725e7d3c737b90a62bb6a9cd0a1337",
+     "bytes": 3474
+    },
+    {
+     "size": 256,
+     "sha256": "b3958391a919e81718007f37a246a3cc8c08eca2108dd9cfdb949872d5b49f59",
+     "bytes": 7984
+    }
+   ],
+   "source": {
+    "kind": "delivered_glyph_on_delivered_plate",
+    "glyph_id": "clock",
+    "file": "assets/huaidj-icons-v1/interface/svg/selected/clock.svg",
+    "sha256": "a784cf55e7ecbf1c8b483fda394822ecf12fa35b717d63a104a122ecc6e88a2a",
+    "plate": "#080A08",
+    "glyph_color": "#B6FF3B",
+    "footprint": 0.75
+   }
+  },
+  {
+   "bin": "HuaiDJComments",
+   "crate": "crates/comment-blocks",
+   "icon_id": "note",
+   "rationale_zh": "把检测/分类结论渲染成备注与 MyTag 文本；图标族里 note = 笔记 / 备注。",
+   "ico": "assets/huaidj-app-icons-v1/ico/HuaiDJComments.ico",
+   "ico_sha256": "7bfe5258a55ea8ac57455c4b6e3a3ca16f2d77512fc4fbba0bc2a3b284928bb4",
+   "ico_bytes": 8699,
+   "frames": [
+    {
+     "size": 16,
+     "sha256": "44565b44ed6592f6bb69af814e39812db01a7a2771b6896ca34568ff5db3c1bb",
+     "bytes": 393
+    },
+    {
+     "size": 20,
+     "sha256": "6aac69539c4dbbbdf474630d28a8489f1d1fd4311758dbc4826a280ed2a8f0ff",
+     "bytes": 377
+    },
+    {
+     "size": 24,
+     "sha256": "34d6c063fad861451ad9c460a2add015a2acf8e2524759da48c48ecc30c3e196",
+     "bytes": 417
+    },
+    {
+     "size": 32,
+     "sha256": "f1bbb237ee8d698d4ac7edb422f9212da7d9af7b996060a2b528c20c552bdd5f",
+     "bytes": 487
+    },
+    {
+     "size": 48,
+     "sha256": "e08c9cfca15ad0eca6b3dab245aa6c40cf14eb6cee9c9cefbc49ff2843447bc1",
+     "bytes": 627
+    },
+    {
+     "size": 64,
+     "sha256": "b8e4187e50afc20a8bf98284d8441767165e6a0128de09976054c62094a6e041",
+     "bytes": 785
+    },
+    {
+     "size": 128,
+     "sha256": "a9fa52c136d0d2a8f51cd182f0167688bd9c8de2e14757211d3cc59a4ec47014",
+     "bytes": 1552
+    },
+    {
+     "size": 256,
+     "sha256": "3868ff4f9498e7b3441f5040bb9cb0e813dde64afbb3e1b35c02775b66731f36",
+     "bytes": 3927
+    }
+   ],
+   "source": {
+    "kind": "delivered_glyph_on_delivered_plate",
+    "glyph_id": "note",
+    "file": "assets/huaidj-icons-v1/interface/svg/selected/note.svg",
+    "sha256": "df42c3a0279dd23d1fd03faab1ac46283e9ec647de617075951e99ebb58f4f46",
+    "plate": "#080A08",
+    "glyph_color": "#B6FF3B",
+    "footprint": 0.75
+   }
+  },
+  {
+   "bin": "HuaiDJEvidence",
+   "crate": "crates/online-evidence",
+   "icon_id": "search",
+   "rationale_zh": "在线证据：向 MusicBrainz/Discogs 查证曲目身份与版本；图标族里 search = 搜索 / 查证。",
+   "ico": "assets/huaidj-app-icons-v1/ico/HuaiDJEvidence.ico",
+   "ico_sha256": "6d0873fa22fe2126028ad5777e50afb1bdf4beafa4e0fabf5eaa28476b96a006",
+   "ico_bytes": 15678,
+   "frames": [
+    {
+     "size": 16,
+     "sha256": "97b749e8979e4ed1188db37474ceb0b7c81c3fde9076bfb4640861f4a0c70565",
+     "bytes": 430
+    },
+    {
+     "size": 20,
+     "sha256": "c263b709932d06cc79d996e78c47aacd6f71211ceadc17ba2ba95759087ff77f",
+     "bytes": 514
+    },
+    {
+     "size": 24,
+     "sha256": "d3c88cd6da938dec503ded19514282513e4702c648c194504cffd06aa1814082",
+     "bytes": 586
+    },
+    {
+     "size": 32,
+     "sha256": "01f4985f129cb526e7a412cd9d016f7f47b53f636b2321209f0af8fe993db98b",
+     "bytes": 771
+    },
+    {
+     "size": 48,
+     "sha256": "d5562e4ff7d1ed5f69a6011128257359e2885fba9b96b7b504e662317a962039",
+     "bytes": 1178
+    },
+    {
+     "size": 64,
+     "sha256": "5c85ece57bd1a6098b8be1061e9970eeda4ce35f65f5beed41918c3ad98acfb7",
+     "bytes": 1528
+    },
+    {
+     "size": 128,
+     "sha256": "a6872bce8dc6bba2c10c6b61b585cdafa669a53cade9df3e5d3029d14990da32",
+     "bytes": 3144
+    },
+    {
+     "size": 256,
+     "sha256": "0c6ef5481625e67510c53ff4e53ec6651e37782f82ec567bfe0b15e6e86db102",
+     "bytes": 7393
+    }
+   ],
+   "source": {
+    "kind": "delivered_glyph_on_delivered_plate",
+    "glyph_id": "search",
+    "file": "assets/huaidj-icons-v1/interface/svg/selected/search.svg",
+    "sha256": "69567395affbef6d899ba1aac73ffcee59013391bd2644c47544ba7261f732d0",
+    "plate": "#080A08",
+    "glyph_color": "#B6FF3B",
+    "footprint": 0.75
+   }
+  },
+  {
+   "bin": "HuaiDJInventoryPilot",
+   "crate": "crates/library-inventory",
+   "icon_id": "list",
+   "rationale_zh": "只读盘点曲库与歌单，输出清单；图标族里 list = 列表 / 清单。",
+   "ico": "assets/huaidj-app-icons-v1/ico/HuaiDJInventoryPilot.ico",
+   "ico_sha256": "0b5ae7a5927c7b159b3bbfca879a2a4e9e55fef73a174af09812c189fa16ce91",
+   "ico_bytes": 8569,
+   "frames": [
+    {
+     "size": 16,
+     "sha256": "a62e5e7929ba41988dc338d38901746f4b39c65a055c57e86403e4f7f290379c",
+     "bytes": 282
+    },
+    {
+     "size": 20,
+     "sha256": "554b6b409dcfd3d6b3cc1fb4a0acd6b9d002009affc766bbcf0846b16650a110",
+     "bytes": 305
+    },
+    {
+     "size": 24,
+     "sha256": "8ccdf152b4b53515fef56d65e5bb66b6a5b10f777a322b628a465336d90d54f4",
+     "bytes": 376
+    },
+    {
+     "size": 32,
+     "sha256": "7fec5c43c5990d38c5a7c9f3a95aa5196529c1270c62995bb5e764f0d23f055e",
+     "bytes": 435
+    },
+    {
+     "size": 48,
+     "sha256": "5ae268d2f4b1811a7351f3b851483428179debf13a46a264366a79f0ffbc48b6",
+     "bytes": 577
+    },
+    {
+     "size": 64,
+     "sha256": "6dbc8efc9ffb995fe08a434dd7836a22d3437c9bd1ad309f1820991c35e9c81d",
+     "bytes": 713
+    },
+    {
+     "size": 128,
+     "sha256": "945b54d895e43617c1e8e9b54c7ff46e2627760b62622b15a79adbe4d1153a5c",
+     "bytes": 1613
+    },
+    {
+     "size": 256,
+     "sha256": "b02376a43267c2ed049743d67225f49b339afc58799f639daeb11387c7dca002",
+     "bytes": 4134
+    }
+   ],
+   "source": {
+    "kind": "delivered_glyph_on_delivered_plate",
+    "glyph_id": "list",
+    "file": "assets/huaidj-icons-v1/interface/svg/selected/list.svg",
+    "sha256": "eca8d9d9f2fa3fd224689bd5c3788cd92f1598789a795e60c07e42adb0bd90d2",
+    "plate": "#080A08",
+    "glyph_color": "#B6FF3B",
+    "footprint": 0.75
+   }
+  },
+  {
+   "bin": "HuaiDJJobCheck",
+   "crate": "crates/job-core",
+   "icon_id": "check",
+   "rationale_zh": "作业契约校验器（--check-request 通过/失败）；图标族里 check = 完成 / 成功。",
+   "ico": "assets/huaidj-app-icons-v1/ico/HuaiDJJobCheck.ico",
+   "ico_sha256": "f88826e9e0691e58e08a52ca5d1f40bba2a970e57a5bec119656a567dee742b3",
+   "ico_bytes": 7466,
+   "frames": [
+    {
+     "size": 16,
+     "sha256": "a166e98e29c1ce3eb8fd2e9b488ac2d20593984c38cf5394618c035aed93a7a1",
+     "bytes": 288
+    },
+    {
+     "size": 20,
+     "sha256": "45fe73f55075cb6e1ae8fb77e27ab5d2561859ea5fa3afadb9c68244a0e4bf96",
+     "bytes": 280
+    },
+    {
+     "size": 24,
+     "sha256": "3bd781d12fc1fb9ad36b6bc6264ff790d348ee4ef871fbaa3ff505da7907c9d4",
+     "bytes": 294
+    },
+    {
+     "size": 32,
+     "sha256": "ba0098ecf4f7f255a8e94d81124581ab4c402d9b08db4cf48a84a84ff37b9c89",
+     "bytes": 362
+    },
+    {
+     "size": 48,
+     "sha256": "c1efa52f506c1735091bbe00f8be39433f1c2ffb9e43c294f68006b1628d36ac",
+     "bytes": 481
+    },
+    {
+     "size": 64,
+     "sha256": "f0bfdf34d9dccae1cec6243de506379fb034f2c380b47c1fe8581d2f68263778",
+     "bytes": 604
+    },
+    {
+     "size": 128,
+     "sha256": "c0814490384b41c6e2e45ab31113ee7bf6198fce6c28c7d79aae2d65b49b5406",
+     "bytes": 1403
+    },
+    {
+     "size": 256,
+     "sha256": "ba49ed7b4cfa65678a88871a1f7767cb709cb0d62e36aab23888f296b59bc657",
+     "bytes": 3620
+    }
+   ],
+   "source": {
+    "kind": "delivered_glyph_on_delivered_plate",
+    "glyph_id": "check",
+    "file": "assets/huaidj-icons-v1/interface/svg/selected/check.svg",
+    "sha256": "d5606b65340ddfd53e2cd6db82dc9efad5b6296a8fa3322c8272d6672f47126b",
+    "plate": "#080A08",
+    "glyph_color": "#B6FF3B",
+    "footprint": 0.75
+   }
+  },
+  {
+   "bin": "HuaiDJLoudnessBalance",
+   "crate": "crates/loudness-balance",
+   "icon_id": "play",
+   "rationale_zh": "响度平衡（EBU R128 分析/渲染/校验）：主题是播放响度与电平；图标族里 play = 播放（音频重放）。",
+   "ico": "assets/huaidj-app-icons-v1/ico/HuaiDJLoudnessBalance.ico",
+   "ico_sha256": "80489dcefade82a3e0a834ae28dd90f4c8e91fed2734b93439c6f5c0ba666e6a",
+   "ico_bytes": 9894,
+   "frames": [
+    {
+     "size": 16,
+     "sha256": "a5d93afd409317401695b2f0d77c9f56b7648b65238806c5039f0454806c691b",
+     "bytes": 385
+    },
+    {
+     "size": 20,
+     "sha256": "9adcfa63c079aa8362b17496e5fcab5f613f8494b1ba272d4c71f763baa46a39",
+     "bytes": 388
+    },
+    {
+     "size": 24,
+     "sha256": "458aa000dc058b2ad12764e4ef9789ea541554c29ef670211564e8178ff997bf",
+     "bytes": 402
+    },
+    {
+     "size": 32,
+     "sha256": "d3dd1179368b761ad1c2f5af813d3b53a5a80203703516f1838c420690c8ed57",
+     "bytes": 509
+    },
+    {
+     "size": 48,
+     "sha256": "914d251f22836fefb438b6c6b5b234050ba511c4784f042ce5b4555a3059af70",
+     "bytes": 676
+    },
+    {
+     "size": 64,
+     "sha256": "800237012bc8915e494722f2006aa3ba9a69b3f5391602b943c58b421b299eea",
+     "bytes": 873
+    },
+    {
+     "size": 128,
+     "sha256": "f1b1348679b35a8cbc3eb9bdb5db9fbdddb926de1e5d6cf70c898b388e20656f",
+     "bytes": 1821
+    },
+    {
+     "size": 256,
+     "sha256": "bc9f56f02d8164b433ecfa6ea115210694d1f2f0754cb6c96a07c09f369146a0",
+     "bytes": 4706
+    }
+   ],
+   "source": {
+    "kind": "delivered_glyph_on_delivered_plate",
+    "glyph_id": "play",
+    "file": "assets/huaidj-icons-v1/interface/svg/selected/play.svg",
+    "sha256": "2883a0c8b641552dd9d5497a470876e6b111aa09871287f9b9caed103add99fa",
+    "plate": "#080A08",
+    "glyph_color": "#B6FF3B",
+    "footprint": 0.75
+   }
+  },
+  {
+   "bin": "HuaiDJMp3Check",
+   "crate": "crates/mp3-frames",
+   "icon_id": "warning",
+   "rationale_zh": "逐 MP3 帧体检：坏帧/可疑帧报出来；图标族里 warning = 警告 / 发现问题。",
+   "ico": "assets/huaidj-app-icons-v1/ico/HuaiDJMp3Check.ico",
+   "ico_sha256": "dd2f6457c45f48695ae022705f57e4e9f1cdb9e267a8a963be8630e9b2d03345",
+   "ico_bytes": 12004,
+   "frames": [
+    {
+     "size": 16,
+     "sha256": "0c6424c05627512c652ebe5ca6791bba63dd6af12a14f1af8966cf1c0bb235e9",
+     "bytes": 384
+    },
+    {
+     "size": 20,
+     "sha256": "727de2e9f58448a6bb1728157ded3a4373983b67fd2665dfae83174e45f31387",
+     "bytes": 415
+    },
+    {
+     "size": 24,
+     "sha256": "de7f8abcb92f894b61294072580cacff485e1398e81f77b76784208c6841747d",
+     "bytes": 456
+    },
+    {
+     "size": 32,
+     "sha256": "eb1cfcd2f5e0097f9367a80e15917b7fb06e906f673fe9270e38cb05e1f58d25",
+     "bytes": 567
+    },
+    {
+     "size": 48,
+     "sha256": "137d0a26680dd92dd64e5c4cd9da85a70632231fabec53f4ebb5f9b87966466b",
+     "bytes": 783
+    },
+    {
+     "size": 64,
+     "sha256": "ef58fc5d5bcb7599c46c8983d92c3e8510d0b0fabbb22e98b40c25487b7d7ae9",
+     "bytes": 1051
+    },
+    {
+     "size": 128,
+     "sha256": "8257059b12de2ae438c41d4b6c7e4fe231974542475aaed6b0a3a2594f7bfcc7",
+     "bytes": 2286
+    },
+    {
+     "size": 256,
+     "sha256": "94d4aa82bb4261cd91da907bff21d4d78112289c3902e9c732c343907d1db8d5",
+     "bytes": 5928
+    }
+   ],
+   "source": {
+    "kind": "delivered_glyph_on_delivered_plate",
+    "glyph_id": "warning",
+    "file": "assets/huaidj-icons-v1/interface/svg/selected/warning.svg",
+    "sha256": "7ab13cd5e6383d9821618ab9999e4a25779490a7e3d48f16d4fdd79d601ce9f2",
+    "plate": "#080A08",
+    "glyph_color": "#B6FF3B",
+    "footprint": 0.75
+   }
+  },
+  {
+   "bin": "HuaiDJPrepare",
+   "crate": "apps/prepare-cli",
+   "icon_id": "start-convert",
+   "rationale_zh": "准备流程的命令行后端（转换/标签/封面/扫描）；图标族里 start-convert = 开始转换 / 开始处理。",
+   "ico": "assets/huaidj-app-icons-v1/ico/HuaiDJPrepare.ico",
+   "ico_sha256": "bac50fa9c474f8eb3cffa323690b4e9c78474a90b9d33aedc644702ebab0da90",
+   "ico_bytes": 10781,
+   "frames": [
+    {
+     "size": 16,
+     "sha256": "b673b6f96a1ea1ee2a39027d1eeed40d02593be30dfc12262651ff4d79be406d",
+     "bytes": 459
+    },
+    {
+     "size": 20,
+     "sha256": "759ac20ba4621e79e497dbcd70864fff9007dc00117017710c5648fe5447c430",
+     "bytes": 424
+    },
+    {
+     "size": 24,
+     "sha256": "23a387d17688fbadbdb5995c23b4d124885e395fdbb07eedbde4f70a0a53840a",
+     "bytes": 478
+    },
+    {
+     "size": 32,
+     "sha256": "539d564ddcf6d3995474e5846c035d4086ce8676e87df05f90fb20d7df431749",
+     "bytes": 588
+    },
+    {
+     "size": 48,
+     "sha256": "30aef428bc7af9e4c9b7e95077457676e6e7d05f63f494fe50c1bcb7c3b5bd20",
+     "bytes": 808
+    },
+    {
+     "size": 64,
+     "sha256": "4cdd1bfda6554de1af7d5e7e0a74c0631fabfe014f65686c00a4e90a4c765743",
+     "bytes": 1041
+    },
+    {
+     "size": 128,
+     "sha256": "83267b2079cd5d0b4b969a4bfe86b69e2f69784a73b6460b6fe45967bf259051",
+     "bytes": 2036
+    },
+    {
+     "size": 256,
+     "sha256": "89002b92b2ce6ff9abfe0705748dfd8f34208233349feb0e79badf2b0d6cf2a9",
+     "bytes": 4813
+    }
+   ],
+   "source": {
+    "kind": "delivered_glyph_on_delivered_plate",
+    "glyph_id": "start-convert",
+    "file": "assets/huaidj-icons-v1/interface/svg/selected/start-convert.svg",
+    "sha256": "32e622c7b12c719f9b029bce9a316adbdf34f20c2d3ffbff67daff027652eb3c",
+    "plate": "#080A08",
+    "glyph_color": "#B6FF3B",
+    "footprint": 0.75
+   }
+  },
+  {
+   "bin": "HuaiDJSources",
+   "crate": "crates/source-discovery",
+   "icon_id": "folder-discover",
+   "rationale_zh": "自动只读发现安装目录/缓存/下载目录；图标族里 folder-discover = 自动发现文件夹。",
+   "ico": "assets/huaidj-app-icons-v1/ico/HuaiDJSources.ico",
+   "ico_sha256": "d5f274dfe5aae35425ec9bb81a7387711dbd03eb11d9b9455ece24a90608c969",
+   "ico_bytes": 13295,
+   "frames": [
+    {
+     "size": 16,
+     "sha256": "4eab5375b3ab0be7dea3cf45ea65ff44ca8a05b2df67ddae168b939ef76da591",
+     "bytes": 456
+    },
+    {
+     "size": 20,
+     "sha256": "fa302e60ff2bcee5c51df2f97f177a1ef0e74a0e64bf668a0aa78fd2d9ad5aa1",
+     "bytes": 490
+    },
+    {
+     "size": 24,
+     "sha256": "1c9407b1dc63dc502167b4c3bea17e91b81054666a858c4c933e6364b8a62f39",
+     "bytes": 560
+    },
+    {
+     "size": 32,
+     "sha256": "81d192916ff931956f9b680d4d4f7d58360c03a3ae8c31531a8f180ed81e44b7",
+     "bytes": 684
+    },
+    {
+     "size": 48,
+     "sha256": "9a6e09f6a03dc0cdb350c3c104abba5db293b3f56d6ddf7b68c69388b84d7422",
+     "bytes": 986
+    },
+    {
+     "size": 64,
+     "sha256": "ed0fa282b9b63a894be238e7cd1c217a87f597c3c11fd7a027f3edfb6254d8bc",
+     "bytes": 1320
+    },
+    {
+     "size": 128,
+     "sha256": "8de07cbdd122666bfa013b984f2522526d28bc6b812bf4ca98026eeb1132429d",
+     "bytes": 2549
+    },
+    {
+     "size": 256,
+     "sha256": "73f2a87381057547b3b54ab59421437fea090f3c011bf6133fc9d7de10804295",
+     "bytes": 6116
+    }
+   ],
+   "source": {
+    "kind": "delivered_glyph_on_delivered_plate",
+    "glyph_id": "folder-discover",
+    "file": "assets/huaidj-icons-v1/interface/svg/selected/folder-discover.svg",
+    "sha256": "04c5e3794c6f4cc3292c312ed84a571420ad8533fc1767c99712334782d14869",
+    "plate": "#080A08",
+    "glyph_color": "#B6FF3B",
+    "footprint": 0.75
+   }
+  },
+  {
+   "bin": "HuaiDJStyle",
+   "crate": "crates/style-classifier",
+   "icon_id": "genre",
+   "rationale_zh": "曲风/风格分类器；图标族里 genre = 曲风（与「音乐分类」一致）。",
+   "ico": "assets/huaidj-app-icons-v1/ico/HuaiDJStyle.ico",
+   "ico_sha256": "f3b14697021141c5b9da7d108758efe4b2449c0cda73ef1fa7c241776f8b5a08",
+   "ico_bytes": 9355,
+   "frames": [
+    {
+     "size": 16,
+     "sha256": "1ae6e55389f553e13aa800b4c1bbe45af653348c84526598728c2452a07f6d78",
+     "bytes": 333
+    },
+    {
+     "size": 20,
+     "sha256": "a09665a4e8f4fe11d52b5ea345c98c69d29f249e9d859e51cf39905a64231db8",
+     "bytes": 369
+    },
+    {
+     "size": 24,
+     "sha256": "1b57d7b75fedfd1a2992e85b40d750eb87853da100c915ed00aa4b78df9c1001",
+     "bytes": 409
+    },
+    {
+     "size": 32,
+     "sha256": "b9153abe72b32a56c86535db3a70d8b2c6d18184d623624467b5c632c2b7356e",
+     "bytes": 511
+    },
+    {
+     "size": 48,
+     "sha256": "970f6747f6079b06cfc8db43bf0bd53b1884fd2b6ef524575a538d6e6f9fdb07",
+     "bytes": 675
+    },
+    {
+     "size": 64,
+     "sha256": "c1407f5397b0dbde3528a43bb93519dca7514c5fe7eccc76442f35e92ebb0761",
+     "bytes": 840
+    },
+    {
+     "size": 128,
+     "sha256": "d2923c148e070112cf30043465fed25c9ed9f21a8f9f8f673b35cb0cf2ccf314",
+     "bytes": 1788
+    },
+    {
+     "size": 256,
+     "sha256": "8435d1193ef7291e7e2e920a3912a76c9e560ff4303a36dc4db418ec52d5b1f5",
+     "bytes": 4296
+    }
+   ],
+   "source": {
+    "kind": "delivered_glyph_on_delivered_plate",
+    "glyph_id": "genre",
+    "file": "assets/huaidj-icons-v1/interface/svg/selected/genre.svg",
+    "sha256": "66053bd883d74a179c352a262c288b3ba272fa4ecb8db0eabf8b0a33a3fb42b6",
+    "plate": "#080A08",
+    "glyph_color": "#B6FF3B",
+    "footprint": 0.75
+   }
+  },
+  {
+   "bin": "HuaiDJUpdate",
+   "crate": "crates/update-core",
+   "icon_id": "download",
+   "rationale_zh": "更新地基：清单/签名/更新源与更新包；图标族里 download = 下载。",
+   "ico": "assets/huaidj-app-icons-v1/ico/HuaiDJUpdate.ico",
+   "ico_sha256": "a011037c17b2cb8ce4ec032f76be39f800628df98a0fd0f00ebc0fc2cdb200ac",
+   "ico_bytes": 8005,
+   "frames": [
+    {
+     "size": 16,
+     "sha256": "545e0b85b1e5ee9b8867aaffb927b53cb306f80d1b9b860f1906676bdf6be978",
+     "bytes": 296
+    },
+    {
+     "size": 20,
+     "sha256": "d54c49d3fa315c6595c5b11e82a0f6e89fb1661bf22732f9b34e10fec4294323",
+     "bytes": 327
+    },
+    {
+     "size": 24,
+     "sha256": "91f81a6ef8786272b752843821a1c0fe47e486ca4feef56893440a0dd50e6faa",
+     "bytes": 352
+    },
+    {
+     "size": 32,
+     "sha256": "a62085bf682633fe1772ab28ba2fc8312ee83c2fafed9d2767d6d6e64343b40a",
+     "bytes": 403
+    },
+    {
+     "size": 48,
+     "sha256": "b736cd54cc8ebb2ba7c0231d679c90f4347ba40c7042d305e03a89e4ac90e472",
+     "bytes": 573
+    },
+    {
+     "size": 64,
+     "sha256": "1d20dcc71c6c44bfab39594c37de25fdc7ab9d534f61dc9a44dbf8dd53ea942d",
+     "bytes": 679
+    },
+    {
+     "size": 128,
+     "sha256": "32fdc7e13742cc3edfd6213bc7adf7a3b80180c61c9a4a4cb3a151073ce7d7da",
+     "bytes": 1427
+    },
+    {
+     "size": 256,
+     "sha256": "28baf6586a911de4275d60462c0097cc5bb592353a61a6f2a5def2e27967642c",
+     "bytes": 3814
+    }
+   ],
+   "source": {
+    "kind": "delivered_glyph_on_delivered_plate",
+    "glyph_id": "download",
+    "file": "assets/huaidj-icons-v1/interface/svg/selected/download.svg",
+    "sha256": "e6cb34872ded58d14f91f6e4f27202cbcd9a13ffaed8f74ef81ab76ce1cf8dcf",
+    "plate": "#080A08",
+    "glyph_color": "#B6FF3B",
+    "footprint": 0.75
+   }
+  },
+  {
+   "bin": "HuaiDJWorkbench",
+   "crate": "apps/prepare-cli",
+   "icon_id": "layers",
+   "rationale_zh": "桌面工作台（多页工作区：引导/整理/曲库会话）；图标族里 layers = 合辑 / 汇总层。",
+   "ico": "assets/huaidj-app-icons-v1/ico/HuaiDJWorkbench.ico",
+   "ico_sha256": "8fd1b16f62e65847418914749c44532e65bea37fed4a7471bbfc44d3e93af2f2",
+   "ico_bytes": 14416,
+   "frames": [
+    {
+     "size": 16,
+     "sha256": "0b123eb74554c71474dafde6691a8f78f326ee5fa2bf3f6e6c0d7e581ffbfe79",
+     "bytes": 431
+    },
+    {
+     "size": 20,
+     "sha256": "f2dbf5cf62ec9098551b8005ce117e2236fcb5e1223ba6bb57b4524dc3c3d107",
+     "bytes": 501
+    },
+    {
+     "size": 24,
+     "sha256": "558f3120422864304d9a511b27bdf2926754f7af91e46bc9b531c44b6add0522",
+     "bytes": 539
+    },
+    {
+     "size": 32,
+     "sha256": "aa2cf7ab05cf94903a08c7065b167a48f05c4bcb23f4f9b930d5205f0820e852",
+     "bytes": 706
+    },
+    {
+     "size": 48,
+     "sha256": "6172c0b49258ffabb3cdf2cfa2bdcc9e4a7384dded456fde083443b4f060d737",
+     "bytes": 1065
+    },
+    {
+     "size": 64,
+     "sha256": "f815aedf59034d45d8968f178b786f926647cd0884cf04a23f00cd38913a9e54",
+     "bytes": 1265
+    },
+    {
+     "size": 128,
+     "sha256": "a97c0b6e33a832817b8bf323349d96865d2413bbed463410c35b01067b330745",
+     "bytes": 2824
+    },
+    {
+     "size": 256,
+     "sha256": "86522877541106aa10d5dcb0edc19d8abc674aa729c72c27f661623c7f01d88c",
+     "bytes": 6951
+    }
+   ],
+   "source": {
+    "kind": "delivered_glyph_on_delivered_plate",
+    "glyph_id": "layers",
+    "file": "assets/huaidj-icons-v1/interface/svg/selected/layers.svg",
+    "sha256": "2014a42c01a8ee3373c05745eba786c150c8bc37dc9a730d942e84a16d9ea604",
+    "plate": "#080A08",
+    "glyph_color": "#B6FF3B",
+    "footprint": 0.75
+   }
+  },
+  {
+   "bin": "DjSetSafeCopy",
+   "crate": "crates/safe-copy",
+   "icon_id": "backup",
+   "rationale_zh": "按已保存的 SET 计划做安全复制（不覆盖、不删除）；图标族里 backup = 备份。",
+   "ico": "assets/huaidj-app-icons-v1/ico/DjSetSafeCopy.ico",
+   "ico_sha256": "12c3771834f6ec2dda9420c7f109e9551a5d3af7cf2a35ecf311ac8aea9ae4ad",
+   "ico_bytes": 9757,
+   "frames": [
+    {
+     "size": 16,
+     "sha256": "2985da936bd8efed5d01f9890975cf3dd9d7cf0291c178c1c36ad3b5f3d41b6f",
+     "bytes": 364
+    },
+    {
+     "size": 20,
+     "sha256": "7ebcacd7f01bd429408683dd9d57e5895e566e098e0014ce71efb8036c593f17",
+     "bytes": 429
+    },
+    {
+     "size": 24,
+     "sha256": "924361993facb7060a16e76d812af4e6ea3a2aca499ac499771b85ad67777d43",
+     "bytes": 459
+    },
+    {
+     "size": 32,
+     "sha256": "8aab3721217bad062d68077c512d867b9874811ba57047b869dab86bfbe8ede4",
+     "bytes": 548
+    },
+    {
+     "size": 48,
+     "sha256": "00732ffa14754de53d3c1b06389c5e3b80d33fc569a7891cf0c3280adc70415a",
+     "bytes": 731
+    },
+    {
+     "size": 64,
+     "sha256": "82f23cdbf5b49d73593a0823464fed000f39b57e7b1bd28a91b362e4dde03e1d",
+     "bytes": 914
+    },
+    {
+     "size": 128,
+     "sha256": "30afd0856629214c4bf6f05cdbc663692dac76b9da1f7625fc58268ba1b69ba8",
+     "bytes": 1792
+    },
+    {
+     "size": 256,
+     "sha256": "0993219154ac3dde262cf6d6e63ad868b1b45451452cae3a097521276bf877b8",
+     "bytes": 4386
+    }
+   ],
+   "source": {
+    "kind": "delivered_glyph_on_delivered_plate",
+    "glyph_id": "backup",
+    "file": "assets/huaidj-icons-v1/interface/svg/selected/backup.svg",
+    "sha256": "2afeb1b179df40cb6e5f1b18c49be08747b3ba02f8884f82e22ed202ce8a1a74",
+    "plate": "#080A08",
+    "glyph_color": "#B6FF3B",
+    "footprint": 0.75
+   }
+  }
+ ]
+}

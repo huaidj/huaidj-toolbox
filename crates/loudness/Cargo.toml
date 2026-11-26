@@ -1,0 +1,35 @@
+# Offline staging crate for the new analysis/decoding dependencies selected in
+# findings/D5-opensource-survey.md. It intentionally holds only a smoke test for
+# now: the real wiring into audio-prepare / conversion-core happens in later
+# changes. Every dependency is pinned exactly so the vendored offline build
+# stays reproducible.
+[package]
+name = "huaidj-loudness"
+version = "0.1.0"
+edition = "2021"
+license.workspace = true
+publish = false
+description = "Offline smoke-test crate pinning the new loudness/analysis/tagging dependencies"
+
+[dependencies]
+# P5 loudness / LUFS / true peak (MIT)
+ebur128 = "=0.1.10"
+# P6 BPM/key/beat grid (MIT OR Apache-2.0). The upstream `ml` feature is NOT
+# enabled on purpose: its ONNX path is a placeholder (`NotImplemented`).
+stratum-dsp = { version = "=1.0.0", default-features = false }
+# P6 ANLZ / export.pdb (MPL-2.0, file-level copyleft, GPL-compatible per MPL 3.3)
+rekordcrate = "=0.3.0"
+# Tag read cross-validation for B4-03 (MIT OR Apache-2.0).
+# Pinned to 0.25.3 on purpose: 0.25.4 requires `flate2 ^1.1.10` while
+# crates/rekordbox-scope pins `flate2 = "=1.1.9"` (semver-compatible duplicate ->
+# resolver conflict), and 0.25.4 does not compile with
+# `default-features = false` (upstream missing imports in the cfg'd-out
+# `handle_compression` branch). 0.25.3 keeps flate2 ^1.1.9 and the default
+# `id3v2_compression_support` feature; see findings/D9-vendor-new-deps.md.
+lofty = "=0.25.3"
+# Non-UTF-8 tag decoding (Apache-2.0 OR MIT) AND BSD-3-Clause
+encoding_rs = "=0.8.42"
+chardetng = "=1.0.0"
+# rekordcrate's BinRead/BinWrite traits, needed in scope to parse/serialize the
+# ANLZ structures (same version rekordcrate selects).
+binrw = "=0.14.2"

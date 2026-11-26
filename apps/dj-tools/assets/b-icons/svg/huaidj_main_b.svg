@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000" role="img" aria-labelledby="title desc">
+  <title id="title">HuaiDj · B折叠磁带</title>
+  <desc id="desc">B折叠磁带轮廓的几何整理稿。原生矢量路径，透明背景，无嵌入位图；统一至少12%画布留白。视觉待确认。</desc>
+  <defs><linearGradient id="color" x1="0" y1="0" x2="0.7" y2="1" gradientUnits="objectBoundingBox"><stop offset="0" stop-color="#D0FF45"/><stop offset="1" stop-color="#BEF72D"/></linearGradient></defs>
+  <g id="mark" fill="url(#color)" transform="translate(-72.862486576 -74.476543750) scale(0.912928265)"><path d="M217 711 L217 452 C217 420 229 401 259 383 L564 222 C607 200 633 220 633 265 L633 476 C633 505 628 512 596 526 L256 685 C230 696 217 705 217 711 Z"/><path d="M217 744 C217 727 221 718 246 712 L319 678 L633 814 L633 995 C633 1036 604 1056 572 1040 L250 890 C227 880 217 866 217 838 Z"/><path d="M626 732 L626 547 C626 514 634 502 666 486 L884 400 C909 389 925 396 948 414 L1015 470 C1035 488 1038 502 1038 529 L1038 872 C1038 903 1022 923 996 936 L832 1007 L832 679 L659 764 C639 773 626 756 626 732 Z"/></g>
+</svg>

@@ -1,0 +1,36 @@
+{
+  "purpose": "Map venue marker, separate from UI line icons",
+  "logical_size": [
+    32,
+    40
+  ],
+  "anchor": [
+    0.5,
+    1
+  ],
+  "tip_note": "Bottom-center anchor includes sub-pixel antialiasing margin. Verify actual map SDK anchor behavior.",
+  "states": {
+    "normal": "Black solid backplate, lime outline and small central ring",
+    "selected": "Lime solid backplate, black central dot plus larger surrounding ring; not color alone"
+  },
+  "png_scales": [
+    1,
+    2,
+    3
+  ],
+  "png_dimensions": [
+    [
+      32,
+      40
+    ],
+    [
+      64,
+      80
+    ],
+    [
+      96,
+      120
+    ]
+  ],
+  "availability": "Proposed map implementation asset, not deployed"
+}

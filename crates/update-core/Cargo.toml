@@ -1,0 +1,20 @@
+[package]
+name = "huaidj-update-core"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+publish = false
+description = "坏DJ工具箱 OTA 更新地基：清单解析 / 版本比较 / Ed25519 签名 + SHA-256 + 尺寸三重校验 / 本地文件源"
+
+[[bin]]
+name = "HuaiDJUpdate"
+path = "src/main.rs"
+
+[build-dependencies]
+huaidj-app-icon-resources = { path = "../huaidj-app-icon-resources" }
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+base64.workspace = true

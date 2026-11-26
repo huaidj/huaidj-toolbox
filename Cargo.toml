@@ -1,0 +1,18 @@
+[workspace]
+members = ["crates/loudness-balance", "crates/rekordbox-scope", "crates/batch-workflow", "crates/conversion-core", "crates/identity-cover", "crates/conversion-outcome", "crates/audio-prepare", "crates/cover-workflow", "apps/prepare-cli", "apps/dj-tools", "crates/safe-copy", "crates/library-organize", "crates/purchase-budget", "crates/library-inventory", "crates/audio-check-native", "crates/mp3-frames", "crates/job-core", "crates/wav-thumbnail-provider", "third_party/dj-audio-bridge", "crates/style-classifier", "crates/loudness", "crates/source-discovery", "crates/quality-forensics", "crates/update-core", "crates/beatgrid", "crates/comment-blocks", "crates/online-evidence"]
+resolver = "2"
+
+[workspace.package]
+license = "GPL-3.0-or-later"
+
+[workspace.dependencies]
+aes = "=0.8.4"
+base64 = "=0.22.1"
+serde = { version = "=1.0.228", features = ["derive"] }
+serde_json = { version = "=1.0.150", features = ["float_roundtrip"] }
+sha2 = "=0.10.9"
+unicode-normalization = "=0.1.25"
+
+anyhow = '=1.0.102'
+unicode-general-category = '=1.1.0'
+unicode-segmentation = '=1.10.1'

@@ -1,0 +1,57 @@
+/target/
+/.cargo-home/
+/run-data/
+/work/
+**/target/
+/crates/audio-check-native/ai-samples/
+
+/reference/
+/harness/runs/
+/harness/runtime/
+/harness/unpacked*/
+**/__pycache__/
+/harness/*.log
+/crates/audio-check-native/evidence/
+/crates/conversion-outcome/test-samples/
+/crates/safe-copy/test-samples/
+
+/harness/input-runtime/
+/harness/window-runtime/
+/harness/worklist-runtime*/
+/harness/public-runtime-r9/
+
+# Local/user data and binaries: exclusion is not a historical privacy audit.
+build.local.cmd
+*.exe
+*.dll
+*.pdb
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+.env
+.env.*
+!.env.example
+**/credentials.toml
+**/credentials.json
+**/node_modules/
+**/.venv/
+/outputs/
+/artwork-cache/
+/user-library/
+/private-data/
+
+# U3-A: the vendored crate snapshot and the bundled static OpenSSL ship with
+# the repository so offline builds work from a plain checkout. The global
+# binary patterns further up (*.dll, *.pdb, *.exe, *.db, ...) must not carve
+# holes out of these trees: their files are byte-frozen third-party content.
+!vendor/**
+!third_party/openssl-static-win64/**
+
+# Historical copyrighted oracle audio and real-library plan snapshots stay local.
+/third_party/dj-audio-bridge/fixtures/qmc/
+/crates/safe-copy/fixtures/26-06-21-full-20260621-file-organize-plan.json
+/crates/safe-copy/fixtures/26-06-27-full-20260628-playlist-write-plan.json
+/crates/safe-copy/fixtures/ui-smoke-20260621-file-organize-plan.json
+/crates/safe-copy/fixtures/ui-smoke-20260621-playlist-write-plan.json

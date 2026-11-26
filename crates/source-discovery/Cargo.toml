@@ -1,0 +1,25 @@
+[package]
+license.workspace = true
+name = "huaidj-source-discovery"
+version = "0.1.0-discovery.1"
+edition = "2021"
+publish = false
+description = "自动只读发现：注册表/平台配置/rekordbox 配置 → 下载目录与曲库位置（多来源展示、区分失败原因）"
+
+[build-dependencies]
+huaidj-app-icon-resources = { path = "../huaidj-app-icon-resources" }
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "=0.61.2", features = [
+    "Win32_Foundation",
+    "Win32_Storage_FileSystem",
+    "Win32_System_Registry",
+] }
+
+[[bin]]
+name = "HuaiDJSources"
+path = "src/main.rs"

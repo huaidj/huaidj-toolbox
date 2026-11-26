@@ -1,0 +1,24 @@
+# U3-A (Q37): byte-exact content for vendored / checksum-pinned trees.
+#
+# Audit evidence (2026-10-14): vendor/.cargo-checksum.json (21,646 pinned
+# files), the icon package manifests (SHA256SUMS.txt / PACKAGE_CHECK.json /
+# asset_inventory.json / app-icons manifest.json + the Rust test that verifies
+# them) and the fixture PROVENANCE files pin per-file sha256 over exact bytes.
+# With core.autocrlf=true (the Windows default) git rewrites CRLF<->LF during
+# add/checkout and silently breaks those pins in every fresh checkout.
+# `-text` disables all line-ending conversion for the matching paths: the
+# committed bytes are exactly what every platform checks out.
+vendor/**                      -text
+third_party/**                 -text
+assets/**                      -text
+apps/dj-tools/assets/**        -text
+crates/safe-copy/fixtures/**   -text
+fixtures/**                    -text
+crates/*/tests/fixtures/**     -text
+models/**                      -text
+# `hash_bytes(include_bytes!(TOOLS_MANIFEST.json))` is compiled into the
+# scanner binaries as their tools-manifest identity; the bytes must be stable.
+crates/audio-check-native/TOOLS_MANIFEST.json  -text
+*.ico                          binary
+*.png                          binary
+*.onnx                         binary

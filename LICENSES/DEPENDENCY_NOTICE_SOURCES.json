@@ -1,0 +1,868 @@
+{
+  "schema": "mixtape.pinned-dependency-notice-supplements.v1",
+  "transport": "credential-free HTTPS; TLS validation enabled",
+  "packages": [
+    {
+      "package": "block2@0.6.2",
+      "declared_license": "MIT",
+      "upstream_path": "crates/block2",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/madsmtm-objc2-b4167b582b2f/LICENSE.md",
+          "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54",
+          "url": "https://raw.githubusercontent.com/madsmtm/objc2/b4167b582b2f75f9a1be75495c41b765344fd03c/LICENSE.md",
+          "upstream_commit": "b4167b582b2f75f9a1be75495c41b765344fd03c",
+          "upstream_repository": "https://github.com/madsmtm/objc2"
+        }
+      ]
+    },
+    {
+      "package": "dispatch2@0.3.1",
+      "declared_license": "Zlib OR Apache-2.0 OR MIT",
+      "upstream_path": "crates/dispatch2",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/madsmtm-objc2-8852b424193c/LICENSE.md",
+          "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54",
+          "url": "https://raw.githubusercontent.com/madsmtm/objc2/8852b424193ca41602281b3d7540d7c8ed51e49a/LICENSE.md",
+          "upstream_commit": "8852b424193ca41602281b3d7540d7c8ed51e49a",
+          "upstream_repository": "https://github.com/madsmtm/objc2"
+        }
+      ]
+    },
+    {
+      "package": "jni-sys-macros@0.4.1",
+      "declared_license": "MIT OR Apache-2.0",
+      "upstream_path": "jni-sys-macros",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/jni-rs-jni-sys-64d77b7a5f11/LICENSE-APACHE",
+          "sha256": "c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08",
+          "url": "https://raw.githubusercontent.com/jni-rs/jni-sys/64d77b7a5f119d7b55b4e2c169a4668067ff59e6/LICENSE-APACHE",
+          "upstream_commit": "64d77b7a5f119d7b55b4e2c169a4668067ff59e6",
+          "upstream_repository": "https://github.com/jni-rs/jni-sys"
+        },
+        {
+          "path": "LICENSES/dependencies/jni-rs-jni-sys-64d77b7a5f11/LICENSE-MIT",
+          "sha256": "1d85bd754b04ceec93e98e890edd1fa3c6a22e81bcb32135806beeccefa51cd1",
+          "url": "https://raw.githubusercontent.com/jni-rs/jni-sys/64d77b7a5f119d7b55b4e2c169a4668067ff59e6/LICENSE-MIT",
+          "upstream_commit": "64d77b7a5f119d7b55b4e2c169a4668067ff59e6",
+          "upstream_repository": "https://github.com/jni-rs/jni-sys"
+        }
+      ]
+    },
+    {
+      "package": "objc2-app-kit@0.3.2",
+      "declared_license": "Zlib OR Apache-2.0 OR MIT",
+      "upstream_path": "framework-crates/objc2-app-kit",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/madsmtm-objc2-7b1abfd750a2/LICENSE.md",
+          "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54",
+          "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+          "upstream_commit": "7b1abfd750a2cacaea71d6a56ecfb83cb7de560b",
+          "upstream_repository": "https://github.com/madsmtm/objc2"
+        }
+      ]
+    },
+    {
+      "package": "objc2-core-foundation@0.3.2",
+      "declared_license": "Zlib OR Apache-2.0 OR MIT",
+      "upstream_path": "framework-crates/objc2-core-foundation",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/madsmtm-objc2-7b1abfd750a2/LICENSE.md",
+          "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54",
+          "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+          "upstream_commit": "7b1abfd750a2cacaea71d6a56ecfb83cb7de560b",
+          "upstream_repository": "https://github.com/madsmtm/objc2"
+        }
+      ]
+    },
+    {
+      "package": "objc2-encode@4.1.0",
+      "declared_license": "MIT",
+      "upstream_path": "crates/objc2-encode",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/madsmtm-objc2-8d214f547736/LICENSE.md",
+          "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54",
+          "url": "https://raw.githubusercontent.com/madsmtm/objc2/8d214f5477365ffcbcbb7de058c86ed9a518efb7/LICENSE.md",
+          "upstream_commit": "8d214f5477365ffcbcbb7de058c86ed9a518efb7",
+          "upstream_repository": "https://github.com/madsmtm/objc2"
+        }
+      ]
+    },
+    {
+      "package": "objc2-exception-helper@0.1.1",
+      "declared_license": "Zlib OR Apache-2.0 OR MIT",
+      "upstream_path": "crates/objc2-exception-helper",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/madsmtm-objc2-8d214f547736/LICENSE.md",
+          "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54",
+          "url": "https://raw.githubusercontent.com/madsmtm/objc2/8d214f5477365ffcbcbb7de058c86ed9a518efb7/LICENSE.md",
+          "upstream_commit": "8d214f5477365ffcbcbb7de058c86ed9a518efb7",
+          "upstream_repository": "https://github.com/madsmtm/objc2"
+        }
+      ]
+    },
+    {
+      "package": "objc2-ui-kit@0.3.2",
+      "declared_license": "Zlib OR Apache-2.0 OR MIT",
+      "upstream_path": "framework-crates/objc2-ui-kit",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/madsmtm-objc2-7b1abfd750a2/LICENSE.md",
+          "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54",
+          "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+          "upstream_commit": "7b1abfd750a2cacaea71d6a56ecfb83cb7de560b",
+          "upstream_repository": "https://github.com/madsmtm/objc2"
+        }
+      ]
+    },
+    {
+      "package": "objc2-web-kit@0.3.2",
+      "declared_license": "Zlib OR Apache-2.0 OR MIT",
+      "upstream_path": "framework-crates/objc2-web-kit",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/madsmtm-objc2-7b1abfd750a2/LICENSE.md",
+          "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54",
+          "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+          "upstream_commit": "7b1abfd750a2cacaea71d6a56ecfb83cb7de560b",
+          "upstream_repository": "https://github.com/madsmtm/objc2"
+        }
+      ]
+    },
+    {
+      "package": "rsqlite-vfs@0.1.1",
+      "declared_license": "MIT",
+      "upstream_path": "crates/rsqlite-vfs",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/Spxg-sqlite-wasm-rs-1bb309784f25/LICENSE",
+          "sha256": "e1c1975c3474cce31722836f101a40ffaf1cc784e4d2f38ce3e77b9712934e78",
+          "url": "https://raw.githubusercontent.com/Spxg/sqlite-wasm-rs/1bb309784f25c401ddf95131dcde4c4cdad7aee7/LICENSE",
+          "upstream_commit": "1bb309784f25c401ddf95131dcde4c4cdad7aee7",
+          "upstream_repository": "https://github.com/Spxg/sqlite-wasm-rs"
+        }
+      ]
+    },
+    {
+      "package": "webview2-com-macros@0.8.1",
+      "declared_license": "MIT",
+      "upstream_path": "crates/callback-macros",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/wravery-webview2-rs-dffa41a8a46d/LICENSE",
+          "sha256": "0dcf41516e608bbcb6cdc5229feb7b86fe4a643b85e7df251133c93408fdac73",
+          "url": "https://raw.githubusercontent.com/wravery/webview2-rs/dffa41a8a46d3f5565eefbff2de57d38d399f158/LICENSE",
+          "upstream_commit": "dffa41a8a46d3f5565eefbff2de57d38d399f158",
+          "upstream_repository": "https://github.com/wravery/webview2-rs"
+        }
+      ]
+    },
+    {
+      "package": "ndk@0.9.0",
+      "declared_license": "MIT OR Apache-2.0",
+      "upstream_path": "ndk",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/rust-mobile-ndk-49bbbba16c58/LICENSE-MIT",
+          "sha256": "508a77d2e7b51d98adeed32648ad124b7b30241a8e70b2e72c99f92d8e5874d1",
+          "url": "https://raw.githubusercontent.com/rust-mobile/ndk/49bbbba16c58ff63cb8a0ad0eca5a9fb7ecaec25/LICENSE-MIT",
+          "upstream_commit": "49bbbba16c58ff63cb8a0ad0eca5a9fb7ecaec25",
+          "upstream_repository": "https://github.com/rust-mobile/ndk"
+        },
+        {
+          "path": "LICENSES/dependencies/rust-mobile-ndk-49bbbba16c58/LICENSE-APACHE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "url": "https://raw.githubusercontent.com/rust-mobile/ndk/49bbbba16c58ff63cb8a0ad0eca5a9fb7ecaec25/LICENSE-APACHE",
+          "upstream_commit": "49bbbba16c58ff63cb8a0ad0eca5a9fb7ecaec25",
+          "upstream_repository": "https://github.com/rust-mobile/ndk"
+        }
+      ]
+    },
+    {
+      "package": "ndk-sys@0.6.0+11769913",
+      "declared_license": "MIT OR Apache-2.0",
+      "upstream_path": "ndk-sys",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/rust-mobile-ndk-49bbbba16c58/LICENSE-MIT",
+          "sha256": "508a77d2e7b51d98adeed32648ad124b7b30241a8e70b2e72c99f92d8e5874d1",
+          "url": "https://raw.githubusercontent.com/rust-mobile/ndk/49bbbba16c58ff63cb8a0ad0eca5a9fb7ecaec25/LICENSE-MIT",
+          "upstream_commit": "49bbbba16c58ff63cb8a0ad0eca5a9fb7ecaec25",
+          "upstream_repository": "https://github.com/rust-mobile/ndk"
+        },
+        {
+          "path": "LICENSES/dependencies/rust-mobile-ndk-49bbbba16c58/LICENSE-APACHE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "url": "https://raw.githubusercontent.com/rust-mobile/ndk/49bbbba16c58ff63cb8a0ad0eca5a9fb7ecaec25/LICENSE-APACHE",
+          "upstream_commit": "49bbbba16c58ff63cb8a0ad0eca5a9fb7ecaec25",
+          "upstream_repository": "https://github.com/rust-mobile/ndk"
+        }
+      ]
+    },
+    {
+      "package": "objc2@0.6.5",
+      "declared_license": "MIT",
+      "upstream_path": "crates/objc2",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/madsmtm-objc2-d7d2fa23ceaa/LICENSE.md",
+          "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54",
+          "url": "https://raw.githubusercontent.com/madsmtm/objc2/d7d2fa23ceaa5e6096c923b081040e5d81b3b9df/LICENSE.md",
+          "upstream_commit": "d7d2fa23ceaa5e6096c923b081040e5d81b3b9df",
+          "upstream_repository": "https://github.com/madsmtm/objc2"
+        }
+      ]
+    },
+    {
+      "package": "webview2-com@0.39.1",
+      "declared_license": "MIT",
+      "upstream_path": "crates/webview2-com",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/wravery-webview2-rs-edc2caf88617/LICENSE",
+          "sha256": "0dcf41516e608bbcb6cdc5229feb7b86fe4a643b85e7df251133c93408fdac73",
+          "url": "https://raw.githubusercontent.com/wravery/webview2-rs/edc2caf886175ccaebe86078c9cfe1ae2a187328/LICENSE",
+          "upstream_commit": "edc2caf886175ccaebe86078c9cfe1ae2a187328",
+          "upstream_repository": "https://github.com/wravery/webview2-rs"
+        }
+      ]
+    },
+    {
+      "package": "webview2-com-sys@0.39.1",
+      "declared_license": "MIT",
+      "upstream_path": "crates/bindings",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/wravery-webview2-rs-edc2caf88617/LICENSE",
+          "sha256": "0dcf41516e608bbcb6cdc5229feb7b86fe4a643b85e7df251133c93408fdac73",
+          "url": "https://raw.githubusercontent.com/wravery/webview2-rs/edc2caf886175ccaebe86078c9cfe1ae2a187328/LICENSE",
+          "upstream_commit": "edc2caf886175ccaebe86078c9cfe1ae2a187328",
+          "upstream_repository": "https://github.com/wravery/webview2-rs"
+        }
+      ]
+    },
+    {
+      "package": "selectors@0.38.0",
+      "declared_license": "MPL-2.0",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/cssparser-0.37.0/LICENSE",
+          "sha256": "fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85",
+          "kind": "standard_license_text",
+          "source": "checksum-verified vendored cssparser-0.37.0/LICENSE",
+          "source_package_checksum": "8c9cdaae01d5ed7882b04d795e7f752f46ff52d2fa3b50a20d28c464510bba98",
+          "limitation": "Unmodified standard MPL-2.0 full text supplements the exact registry manifest declaration; source headers retain their own copyright. Not claimed to be a file fetched from selectors upstream."
+        }
+      ],
+      "supplement_note": "Unmodified standard MPL-2.0 full text supplements the exact registry manifest declaration; source headers retain their own copyright. Not claimed to be a file fetched from selectors upstream."
+    },
+    {
+      "package": "winapi-i686-pc-windows-gnu@0.4.0",
+      "declared_license": "MIT/Apache-2.0",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/winapi-0.3.9/LICENSE-MIT",
+          "sha256": "ce7bc3499fee93d5022ef430d5e4201e79a6d9154f3974e42f41349f0569e09b",
+          "kind": "same_project_notice",
+          "source": "checksum-verified vendored winapi-0.3.9/LICENSE-MIT",
+          "source_package_checksum": "5c839a674fcd7a98952e593242ea400abe93992746761e38641405d28b00f419",
+          "limitation": "The GNU target crates declare MIT/Apache-2.0 but package no notice or VCS commit. Preserve winapi-rs project notices from checksum-verified sibling winapi 0.3.9; exact target-crate upstream correspondence remains unverified, and no binary-source clearance is claimed."
+        },
+        {
+          "path": "LICENSES/dependencies/winapi-0.3.9/LICENSE-APACHE",
+          "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "kind": "same_project_notice",
+          "source": "checksum-verified vendored winapi-0.3.9/LICENSE-APACHE",
+          "source_package_checksum": "5c839a674fcd7a98952e593242ea400abe93992746761e38641405d28b00f419",
+          "limitation": "The GNU target crates declare MIT/Apache-2.0 but package no notice or VCS commit. Preserve winapi-rs project notices from checksum-verified sibling winapi 0.3.9; exact target-crate upstream correspondence remains unverified, and no binary-source clearance is claimed."
+        }
+      ],
+      "supplement_note": "The GNU target crates declare MIT/Apache-2.0 but package no notice or VCS commit. Preserve winapi-rs project notices from checksum-verified sibling winapi 0.3.9; exact target-crate upstream correspondence remains unverified, and no binary-source clearance is claimed."
+    },
+    {
+      "package": "winapi-x86_64-pc-windows-gnu@0.4.0",
+      "declared_license": "MIT/Apache-2.0",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/winapi-0.3.9/LICENSE-MIT",
+          "sha256": "ce7bc3499fee93d5022ef430d5e4201e79a6d9154f3974e42f41349f0569e09b",
+          "kind": "same_project_notice",
+          "source": "checksum-verified vendored winapi-0.3.9/LICENSE-MIT",
+          "source_package_checksum": "5c839a674fcd7a98952e593242ea400abe93992746761e38641405d28b00f419",
+          "limitation": "The GNU target crates declare MIT/Apache-2.0 but package no notice or VCS commit. Preserve winapi-rs project notices from checksum-verified sibling winapi 0.3.9; exact target-crate upstream correspondence remains unverified, and no binary-source clearance is claimed."
+        },
+        {
+          "path": "LICENSES/dependencies/winapi-0.3.9/LICENSE-APACHE",
+          "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "kind": "same_project_notice",
+          "source": "checksum-verified vendored winapi-0.3.9/LICENSE-APACHE",
+          "source_package_checksum": "5c839a674fcd7a98952e593242ea400abe93992746761e38641405d28b00f419",
+          "limitation": "The GNU target crates declare MIT/Apache-2.0 but package no notice or VCS commit. Preserve winapi-rs project notices from checksum-verified sibling winapi 0.3.9; exact target-crate upstream correspondence remains unverified, and no binary-source clearance is claimed."
+        }
+      ],
+      "supplement_note": "The GNU target crates declare MIT/Apache-2.0 but package no notice or VCS commit. Preserve winapi-rs project notices from checksum-verified sibling winapi 0.3.9; exact target-crate upstream correspondence remains unverified, and no binary-source clearance is claimed."
+    },
+    {
+      "package": "r-efi@6.0.0",
+      "declared_license": "MIT OR Apache-2.0 OR LGPL-2.1-or-later",
+      "upstream_path": "",
+      "selected_license": "MIT",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/r-efi-r-efi-7e1b0322d31d/AUTHORS",
+          "sha256": "d027e91dbc9cdbb2f1190068e498bd6b61cff022b6a032b191021ba658d96111",
+          "url": "https://raw.githubusercontent.com/r-efi/r-efi/7e1b0322d31d625f81a5656096330934f9cd835d/AUTHORS",
+          "upstream_commit": "7e1b0322d31d625f81a5656096330934f9cd835d",
+          "upstream_repository": "https://github.com/r-efi/r-efi"
+        }
+      ]
+    },
+    {
+      "package": "wasip3@0.4.0+wasi-0.3.0-rc-2026-01-06",
+      "declared_license": "Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT",
+      "upstream_path": "crates/wasip3",
+      "selected_license": "MIT",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/bytecodealliance-wasi-rs-06ce201370fc/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+          "url": "https://raw.githubusercontent.com/bytecodealliance/wasi-rs/06ce201370fcde0d1b0d47cac8ecb1b0b312c9f9/LICENSE-MIT",
+          "upstream_commit": "06ce201370fcde0d1b0d47cac8ecb1b0b312c9f9",
+          "upstream_repository": "https://github.com/bytecodealliance/wasi-rs"
+        }
+      ]
+    },
+    {
+      "package": "wasm-encoder@0.244.0",
+      "declared_license": "Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT",
+      "upstream_path": "crates/wasm-encoder",
+      "selected_license": "MIT",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/bytecodealliance-wasm-tools-d4e317f22c3b/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+          "url": "https://raw.githubusercontent.com/bytecodealliance/wasm-tools/d4e317f22c3bace76cb3205003bcc34b4929037d/LICENSE-MIT",
+          "upstream_commit": "d4e317f22c3bace76cb3205003bcc34b4929037d",
+          "upstream_repository": "https://github.com/bytecodealliance/wasm-tools"
+        }
+      ]
+    },
+    {
+      "package": "wasmparser@0.244.0",
+      "declared_license": "Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT",
+      "upstream_path": "crates/wasmparser",
+      "selected_license": "MIT",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/bytecodealliance-wasm-tools-d4e317f22c3b/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+          "url": "https://raw.githubusercontent.com/bytecodealliance/wasm-tools/d4e317f22c3bace76cb3205003bcc34b4929037d/LICENSE-MIT",
+          "upstream_commit": "d4e317f22c3bace76cb3205003bcc34b4929037d",
+          "upstream_repository": "https://github.com/bytecodealliance/wasm-tools"
+        }
+      ]
+    },
+    {
+      "package": "wit-component@0.244.0",
+      "declared_license": "Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT",
+      "upstream_path": "crates/wit-component",
+      "selected_license": "MIT",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/bytecodealliance-wasm-tools-d4e317f22c3b/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+          "url": "https://raw.githubusercontent.com/bytecodealliance/wasm-tools/d4e317f22c3bace76cb3205003bcc34b4929037d/LICENSE-MIT",
+          "upstream_commit": "d4e317f22c3bace76cb3205003bcc34b4929037d",
+          "upstream_repository": "https://github.com/bytecodealliance/wasm-tools"
+        }
+      ]
+    },
+    {
+      "package": "wit-parser@0.244.0",
+      "declared_license": "Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT",
+      "upstream_path": "crates/wit-parser",
+      "selected_license": "MIT",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/bytecodealliance-wasm-tools-d4e317f22c3b/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+          "url": "https://raw.githubusercontent.com/bytecodealliance/wasm-tools/d4e317f22c3bace76cb3205003bcc34b4929037d/LICENSE-MIT",
+          "upstream_commit": "d4e317f22c3bace76cb3205003bcc34b4929037d",
+          "upstream_repository": "https://github.com/bytecodealliance/wasm-tools"
+        }
+      ]
+    },
+    {
+      "package": "binrw@0.14.2",
+      "declared_license": "MIT",
+      "upstream_path": "binrw",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/jam1garner-binrw-4f71a3561140/LICENSE",
+          "sha256": "08159509fe99d146416fe110053a7360ddfccbba5f0c8f955bdbda025d4d2a20",
+          "url": "https://raw.githubusercontent.com/jam1garner/binrw/4f71a3561140e8ae1e8cd6bdd118c3555636d0b2/LICENSE",
+          "upstream_commit": "4f71a3561140e8ae1e8cd6bdd118c3555636d0b2",
+          "upstream_repository": "https://github.com/jam1garner/binrw"
+        }
+      ]
+    },
+    {
+      "package": "binrw_derive@0.14.2",
+      "declared_license": "MIT",
+      "upstream_path": "binrw_derive",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/jam1garner-binrw-4f71a3561140/LICENSE",
+          "sha256": "08159509fe99d146416fe110053a7360ddfccbba5f0c8f955bdbda025d4d2a20",
+          "url": "https://raw.githubusercontent.com/jam1garner/binrw/4f71a3561140e8ae1e8cd6bdd118c3555636d0b2/LICENSE",
+          "upstream_commit": "4f71a3561140e8ae1e8cd6bdd118c3555636d0b2",
+          "upstream_repository": "https://github.com/jam1garner/binrw"
+        }
+      ]
+    },
+    {
+      "package": "dasp_frame@0.11.0",
+      "declared_license": "MIT OR Apache-2.0",
+      "upstream_path": "dasp_frame",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/rustaudio-dasp-221b81038c52/LICENSE-MIT",
+          "sha256": "b1d6df41ed3aa96806e74c729444d7c121d90e6660a6aed01d298e03fde475a0",
+          "url": "https://raw.githubusercontent.com/rustaudio/dasp/221b81038c528bf3fc364a8ab5cc4b2e52f7dbfc/LICENSE-MIT",
+          "upstream_commit": "221b81038c528bf3fc364a8ab5cc4b2e52f7dbfc",
+          "upstream_repository": "https://github.com/rustaudio/dasp"
+        },
+        {
+          "path": "LICENSES/dependencies/rustaudio-dasp-221b81038c52/LICENSE-APACHE",
+          "sha256": "756c8d2ab2dc24f256e1455b5f03937f4933d83d7bc9f2d55009fc962377d512",
+          "url": "https://raw.githubusercontent.com/rustaudio/dasp/221b81038c528bf3fc364a8ab5cc4b2e52f7dbfc/LICENSE-APACHE",
+          "upstream_commit": "221b81038c528bf3fc364a8ab5cc4b2e52f7dbfc",
+          "upstream_repository": "https://github.com/rustaudio/dasp"
+        }
+      ]
+    },
+    {
+      "package": "dasp_sample@0.11.0",
+      "declared_license": "MIT OR Apache-2.0",
+      "upstream_path": "dasp_sample",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/rustaudio-sample-97c3bb9b2363/LICENSE-MIT",
+          "sha256": "b1d6df41ed3aa96806e74c729444d7c121d90e6660a6aed01d298e03fde475a0",
+          "url": "https://raw.githubusercontent.com/rustaudio/sample/97c3bb9b2363c0b46ac1633858bf1054fd02a980/LICENSE-MIT",
+          "upstream_commit": "97c3bb9b2363c0b46ac1633858bf1054fd02a980",
+          "upstream_repository": "https://github.com/rustaudio/sample"
+        },
+        {
+          "path": "LICENSES/dependencies/rustaudio-sample-97c3bb9b2363/LICENSE-APACHE",
+          "sha256": "756c8d2ab2dc24f256e1455b5f03937f4933d83d7bc9f2d55009fc962377d512",
+          "url": "https://raw.githubusercontent.com/rustaudio/sample/97c3bb9b2363c0b46ac1633858bf1054fd02a980/LICENSE-APACHE",
+          "upstream_commit": "97c3bb9b2363c0b46ac1633858bf1054fd02a980",
+          "upstream_repository": "https://github.com/rustaudio/sample"
+        }
+      ]
+    },
+    {
+      "package": "lofty@0.25.3",
+      "declared_license": "MIT OR Apache-2.0",
+      "upstream_path": "lofty",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/Serial-ATA-lofty-rs-423ff7141487/LICENSE-MIT",
+          "sha256": "0884e92e74c08412d08bb7cbd121e3c09cbf2ae357972440b06f81b3305b0176",
+          "url": "https://raw.githubusercontent.com/Serial-ATA/lofty-rs/423ff714148726f1568e1ef127f525269c0e50a2/LICENSE-MIT",
+          "upstream_commit": "423ff714148726f1568e1ef127f525269c0e50a2",
+          "upstream_repository": "https://github.com/Serial-ATA/lofty-rs"
+        },
+        {
+          "path": "LICENSES/dependencies/Serial-ATA-lofty-rs-423ff7141487/LICENSE-APACHE",
+          "sha256": "33ee463a651c2dd0417e68e97d97c811c7bb19280c2116bff9906fe8d2718551",
+          "url": "https://raw.githubusercontent.com/Serial-ATA/lofty-rs/423ff714148726f1568e1ef127f525269c0e50a2/LICENSE-APACHE",
+          "upstream_commit": "423ff714148726f1568e1ef127f525269c0e50a2",
+          "upstream_repository": "https://github.com/Serial-ATA/lofty-rs"
+        }
+      ]
+    },
+    {
+      "package": "lofty_attr@0.13.0",
+      "declared_license": "MIT OR Apache-2.0",
+      "upstream_path": "lofty_attr",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/Serial-ATA-lofty-rs-5affdd9aea68/LICENSE-MIT",
+          "sha256": "0884e92e74c08412d08bb7cbd121e3c09cbf2ae357972440b06f81b3305b0176",
+          "url": "https://raw.githubusercontent.com/Serial-ATA/lofty-rs/5affdd9aea68e7b06d5e1a651bec7814882f44c7/LICENSE-MIT",
+          "upstream_commit": "5affdd9aea68e7b06d5e1a651bec7814882f44c7",
+          "upstream_repository": "https://github.com/Serial-ATA/lofty-rs"
+        },
+        {
+          "path": "LICENSES/dependencies/Serial-ATA-lofty-rs-5affdd9aea68/LICENSE-APACHE",
+          "sha256": "33ee463a651c2dd0417e68e97d97c811c7bb19280c2116bff9906fe8d2718551",
+          "url": "https://raw.githubusercontent.com/Serial-ATA/lofty-rs/5affdd9aea68e7b06d5e1a651bec7814882f44c7/LICENSE-APACHE",
+          "upstream_commit": "5affdd9aea68e7b06d5e1a651bec7814882f44c7",
+          "upstream_repository": "https://github.com/Serial-ATA/lofty-rs"
+        }
+      ]
+    },
+    {
+      "package": "modular-bitfield-impl@0.11.2",
+      "declared_license": "MIT/Apache-2.0",
+      "upstream_path": "modular-bitfield-impl",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/robbepop-modular-bitfield-3eb7cfce96ab/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+          "url": "https://raw.githubusercontent.com/robbepop/modular-bitfield/3eb7cfce96abc4f0ec2ce05e534d54365e271703/LICENSE-MIT",
+          "upstream_commit": "3eb7cfce96abc4f0ec2ce05e534d54365e271703",
+          "upstream_repository": "https://github.com/robbepop/modular-bitfield"
+        },
+        {
+          "path": "LICENSES/dependencies/robbepop-modular-bitfield-3eb7cfce96ab/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+          "url": "https://raw.githubusercontent.com/robbepop/modular-bitfield/3eb7cfce96abc4f0ec2ce05e534d54365e271703/LICENSE-APACHE",
+          "upstream_commit": "3eb7cfce96abc4f0ec2ce05e534d54365e271703",
+          "upstream_repository": "https://github.com/robbepop/modular-bitfield"
+        }
+      ]
+    },
+    {
+      "package": "ogg_pager@0.7.2",
+      "declared_license": "MIT OR Apache-2.0",
+      "upstream_path": "ogg_pager",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/Serial-ATA-lofty-rs-76ff7093a1f6/LICENSE-MIT",
+          "sha256": "0884e92e74c08412d08bb7cbd121e3c09cbf2ae357972440b06f81b3305b0176",
+          "url": "https://raw.githubusercontent.com/Serial-ATA/lofty-rs/76ff7093a1f6a98c60297de4695709d04c8c1f47/LICENSE-MIT",
+          "upstream_commit": "76ff7093a1f6a98c60297de4695709d04c8c1f47",
+          "upstream_repository": "https://github.com/Serial-ATA/lofty-rs"
+        },
+        {
+          "path": "LICENSES/dependencies/Serial-ATA-lofty-rs-76ff7093a1f6/LICENSE-APACHE",
+          "sha256": "33ee463a651c2dd0417e68e97d97c811c7bb19280c2116bff9906fe8d2718551",
+          "url": "https://raw.githubusercontent.com/Serial-ATA/lofty-rs/76ff7093a1f6a98c60297de4695709d04c8c1f47/LICENSE-APACHE",
+          "upstream_commit": "76ff7093a1f6a98c60297de4695709d04c8c1f47",
+          "upstream_repository": "https://github.com/Serial-ATA/lofty-rs"
+        }
+      ]
+    },
+    {
+      "package": "parse-display@0.10.0",
+      "declared_license": "MIT OR Apache-2.0",
+      "upstream_path": "parse-display",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/frozenlib-parse-display-de8546b47594/LICENSE-MIT",
+          "sha256": "6bc408f28bc8a44878bd7b87f5dd477fe0a02f6d4e928dc18e291052b962f34f",
+          "url": "https://raw.githubusercontent.com/frozenlib/parse-display/de8546b47594e267b64e4dbc90b26f5500a19bff/LICENSE-MIT",
+          "upstream_commit": "de8546b47594e267b64e4dbc90b26f5500a19bff",
+          "upstream_repository": "https://github.com/frozenlib/parse-display"
+        },
+        {
+          "path": "LICENSES/dependencies/frozenlib-parse-display-de8546b47594/LICENSE-APACHE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "url": "https://raw.githubusercontent.com/frozenlib/parse-display/de8546b47594e267b64e4dbc90b26f5500a19bff/LICENSE-APACHE",
+          "upstream_commit": "de8546b47594e267b64e4dbc90b26f5500a19bff",
+          "upstream_repository": "https://github.com/frozenlib/parse-display"
+        }
+      ]
+    },
+    {
+      "package": "parse-display-derive@0.10.0",
+      "declared_license": "MIT OR Apache-2.0",
+      "upstream_path": "parse-display-derive",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/frozenlib-parse-display-de8546b47594/LICENSE-MIT",
+          "sha256": "6bc408f28bc8a44878bd7b87f5dd477fe0a02f6d4e928dc18e291052b962f34f",
+          "url": "https://raw.githubusercontent.com/frozenlib/parse-display/de8546b47594e267b64e4dbc90b26f5500a19bff/LICENSE-MIT",
+          "upstream_commit": "de8546b47594e267b64e4dbc90b26f5500a19bff",
+          "upstream_repository": "https://github.com/frozenlib/parse-display"
+        },
+        {
+          "path": "LICENSES/dependencies/frozenlib-parse-display-de8546b47594/LICENSE-APACHE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "url": "https://raw.githubusercontent.com/frozenlib/parse-display/de8546b47594e267b64e4dbc90b26f5500a19bff/LICENSE-APACHE",
+          "upstream_commit": "de8546b47594e267b64e4dbc90b26f5500a19bff",
+          "upstream_repository": "https://github.com/frozenlib/parse-display"
+        }
+      ]
+    },
+    {
+      "package": "structmeta@0.3.0",
+      "declared_license": "MIT OR Apache-2.0",
+      "upstream_path": "structmeta",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/frozenlib-structmeta-f1c6394d81cd/LICENSE-MIT",
+          "sha256": "ddb60e03aa20910515ff5d52d73e3a3152e9b83198a8ed79c58c057cc0d58ef6",
+          "url": "https://raw.githubusercontent.com/frozenlib/structmeta/f1c6394d81cd57d3d6840b25175761c9bb9788e9/LICENSE-MIT",
+          "upstream_commit": "f1c6394d81cd57d3d6840b25175761c9bb9788e9",
+          "upstream_repository": "https://github.com/frozenlib/structmeta"
+        },
+        {
+          "path": "LICENSES/dependencies/frozenlib-structmeta-f1c6394d81cd/LICENSE-APACHE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "url": "https://raw.githubusercontent.com/frozenlib/structmeta/f1c6394d81cd57d3d6840b25175761c9bb9788e9/LICENSE-APACHE",
+          "upstream_commit": "f1c6394d81cd57d3d6840b25175761c9bb9788e9",
+          "upstream_repository": "https://github.com/frozenlib/structmeta"
+        }
+      ]
+    },
+    {
+      "package": "structmeta-derive@0.3.0",
+      "declared_license": "MIT OR Apache-2.0",
+      "upstream_path": "structmeta-derive",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/frozenlib-structmeta-f1c6394d81cd/LICENSE-MIT",
+          "sha256": "ddb60e03aa20910515ff5d52d73e3a3152e9b83198a8ed79c58c057cc0d58ef6",
+          "url": "https://raw.githubusercontent.com/frozenlib/structmeta/f1c6394d81cd57d3d6840b25175761c9bb9788e9/LICENSE-MIT",
+          "upstream_commit": "f1c6394d81cd57d3d6840b25175761c9bb9788e9",
+          "upstream_repository": "https://github.com/frozenlib/structmeta"
+        },
+        {
+          "path": "LICENSES/dependencies/frozenlib-structmeta-f1c6394d81cd/LICENSE-APACHE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "url": "https://raw.githubusercontent.com/frozenlib/structmeta/f1c6394d81cd57d3d6840b25175761c9bb9788e9/LICENSE-APACHE",
+          "upstream_commit": "f1c6394d81cd57d3d6840b25175761c9bb9788e9",
+          "upstream_repository": "https://github.com/frozenlib/structmeta"
+        }
+      ]
+    },
+    {
+      "package": "symphonia@0.5.5",
+      "declared_license": "MPL-2.0",
+      "upstream_path": "symphonia",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/pdeljanov-Symphonia-6d533f261509/LICENSE",
+          "sha256": "c76f740d1521b9bed9ca7a04ad526c310493c62621b1341d623b431736533b30",
+          "url": "https://raw.githubusercontent.com/pdeljanov/Symphonia/6d533f26150953a882a6a111ebd13f0abf7129d5/LICENSE",
+          "upstream_commit": "6d533f26150953a882a6a111ebd13f0abf7129d5",
+          "upstream_repository": "https://github.com/pdeljanov/Symphonia"
+        }
+      ]
+    },
+    {
+      "package": "symphonia-bundle-flac@0.5.5",
+      "declared_license": "MPL-2.0",
+      "upstream_path": "symphonia-bundle-flac",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/pdeljanov-Symphonia-6d533f261509/LICENSE",
+          "sha256": "c76f740d1521b9bed9ca7a04ad526c310493c62621b1341d623b431736533b30",
+          "url": "https://raw.githubusercontent.com/pdeljanov/Symphonia/6d533f26150953a882a6a111ebd13f0abf7129d5/LICENSE",
+          "upstream_commit": "6d533f26150953a882a6a111ebd13f0abf7129d5",
+          "upstream_repository": "https://github.com/pdeljanov/Symphonia"
+        }
+      ]
+    },
+    {
+      "package": "symphonia-bundle-mp3@0.5.5",
+      "declared_license": "MPL-2.0",
+      "upstream_path": "symphonia-bundle-mp3",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/pdeljanov-Symphonia-6d533f261509/LICENSE",
+          "sha256": "c76f740d1521b9bed9ca7a04ad526c310493c62621b1341d623b431736533b30",
+          "url": "https://raw.githubusercontent.com/pdeljanov/Symphonia/6d533f26150953a882a6a111ebd13f0abf7129d5/LICENSE",
+          "upstream_commit": "6d533f26150953a882a6a111ebd13f0abf7129d5",
+          "upstream_repository": "https://github.com/pdeljanov/Symphonia"
+        }
+      ]
+    },
+    {
+      "package": "symphonia-codec-aac@0.5.5",
+      "declared_license": "MPL-2.0",
+      "upstream_path": "symphonia-codec-aac",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/pdeljanov-Symphonia-6d533f261509/LICENSE",
+          "sha256": "c76f740d1521b9bed9ca7a04ad526c310493c62621b1341d623b431736533b30",
+          "url": "https://raw.githubusercontent.com/pdeljanov/Symphonia/6d533f26150953a882a6a111ebd13f0abf7129d5/LICENSE",
+          "upstream_commit": "6d533f26150953a882a6a111ebd13f0abf7129d5",
+          "upstream_repository": "https://github.com/pdeljanov/Symphonia"
+        }
+      ]
+    },
+    {
+      "package": "symphonia-codec-adpcm@0.5.5",
+      "declared_license": "MPL-2.0",
+      "upstream_path": "symphonia-codec-adpcm",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/pdeljanov-Symphonia-6d533f261509/LICENSE",
+          "sha256": "c76f740d1521b9bed9ca7a04ad526c310493c62621b1341d623b431736533b30",
+          "url": "https://raw.githubusercontent.com/pdeljanov/Symphonia/6d533f26150953a882a6a111ebd13f0abf7129d5/LICENSE",
+          "upstream_commit": "6d533f26150953a882a6a111ebd13f0abf7129d5",
+          "upstream_repository": "https://github.com/pdeljanov/Symphonia"
+        }
+      ]
+    },
+    {
+      "package": "symphonia-codec-alac@0.5.5",
+      "declared_license": "MPL-2.0",
+      "upstream_path": "symphonia-codec-alac",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/pdeljanov-Symphonia-6d533f261509/LICENSE",
+          "sha256": "c76f740d1521b9bed9ca7a04ad526c310493c62621b1341d623b431736533b30",
+          "url": "https://raw.githubusercontent.com/pdeljanov/Symphonia/6d533f26150953a882a6a111ebd13f0abf7129d5/LICENSE",
+          "upstream_commit": "6d533f26150953a882a6a111ebd13f0abf7129d5",
+          "upstream_repository": "https://github.com/pdeljanov/Symphonia"
+        }
+      ]
+    },
+    {
+      "package": "symphonia-codec-pcm@0.5.5",
+      "declared_license": "MPL-2.0",
+      "upstream_path": "symphonia-codec-pcm",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/pdeljanov-Symphonia-6d533f261509/LICENSE",
+          "sha256": "c76f740d1521b9bed9ca7a04ad526c310493c62621b1341d623b431736533b30",
+          "url": "https://raw.githubusercontent.com/pdeljanov/Symphonia/6d533f26150953a882a6a111ebd13f0abf7129d5/LICENSE",
+          "upstream_commit": "6d533f26150953a882a6a111ebd13f0abf7129d5",
+          "upstream_repository": "https://github.com/pdeljanov/Symphonia"
+        }
+      ]
+    },
+    {
+      "package": "symphonia-codec-vorbis@0.5.5",
+      "declared_license": "MPL-2.0",
+      "upstream_path": "symphonia-codec-vorbis",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/pdeljanov-Symphonia-6d533f261509/LICENSE",
+          "sha256": "c76f740d1521b9bed9ca7a04ad526c310493c62621b1341d623b431736533b30",
+          "url": "https://raw.githubusercontent.com/pdeljanov/Symphonia/6d533f26150953a882a6a111ebd13f0abf7129d5/LICENSE",
+          "upstream_commit": "6d533f26150953a882a6a111ebd13f0abf7129d5",
+          "upstream_repository": "https://github.com/pdeljanov/Symphonia"
+        }
+      ]
+    },
+    {
+      "package": "symphonia-core@0.5.5",
+      "declared_license": "MPL-2.0",
+      "upstream_path": "symphonia-core",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/pdeljanov-Symphonia-6d533f261509/LICENSE",
+          "sha256": "c76f740d1521b9bed9ca7a04ad526c310493c62621b1341d623b431736533b30",
+          "url": "https://raw.githubusercontent.com/pdeljanov/Symphonia/6d533f26150953a882a6a111ebd13f0abf7129d5/LICENSE",
+          "upstream_commit": "6d533f26150953a882a6a111ebd13f0abf7129d5",
+          "upstream_repository": "https://github.com/pdeljanov/Symphonia"
+        }
+      ]
+    },
+    {
+      "package": "symphonia-format-caf@0.5.5",
+      "declared_license": "MPL-2.0",
+      "upstream_path": "symphonia-format-caf",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/pdeljanov-Symphonia-6d533f261509/LICENSE",
+          "sha256": "c76f740d1521b9bed9ca7a04ad526c310493c62621b1341d623b431736533b30",
+          "url": "https://raw.githubusercontent.com/pdeljanov/Symphonia/6d533f26150953a882a6a111ebd13f0abf7129d5/LICENSE",
+          "upstream_commit": "6d533f26150953a882a6a111ebd13f0abf7129d5",
+          "upstream_repository": "https://github.com/pdeljanov/Symphonia"
+        }
+      ]
+    },
+    {
+      "package": "symphonia-format-isomp4@0.5.5",
+      "declared_license": "MPL-2.0",
+      "upstream_path": "symphonia-format-isomp4",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/pdeljanov-Symphonia-6d533f261509/LICENSE",
+          "sha256": "c76f740d1521b9bed9ca7a04ad526c310493c62621b1341d623b431736533b30",
+          "url": "https://raw.githubusercontent.com/pdeljanov/Symphonia/6d533f26150953a882a6a111ebd13f0abf7129d5/LICENSE",
+          "upstream_commit": "6d533f26150953a882a6a111ebd13f0abf7129d5",
+          "upstream_repository": "https://github.com/pdeljanov/Symphonia"
+        }
+      ]
+    },
+    {
+      "package": "symphonia-format-mkv@0.5.5",
+      "declared_license": "MPL-2.0",
+      "upstream_path": "symphonia-format-mkv",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/pdeljanov-Symphonia-6d533f261509/LICENSE",
+          "sha256": "c76f740d1521b9bed9ca7a04ad526c310493c62621b1341d623b431736533b30",
+          "url": "https://raw.githubusercontent.com/pdeljanov/Symphonia/6d533f26150953a882a6a111ebd13f0abf7129d5/LICENSE",
+          "upstream_commit": "6d533f26150953a882a6a111ebd13f0abf7129d5",
+          "upstream_repository": "https://github.com/pdeljanov/Symphonia"
+        }
+      ]
+    },
+    {
+      "package": "symphonia-format-ogg@0.5.5",
+      "declared_license": "MPL-2.0",
+      "upstream_path": "symphonia-format-ogg",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/pdeljanov-Symphonia-6d533f261509/LICENSE",
+          "sha256": "c76f740d1521b9bed9ca7a04ad526c310493c62621b1341d623b431736533b30",
+          "url": "https://raw.githubusercontent.com/pdeljanov/Symphonia/6d533f26150953a882a6a111ebd13f0abf7129d5/LICENSE",
+          "upstream_commit": "6d533f26150953a882a6a111ebd13f0abf7129d5",
+          "upstream_repository": "https://github.com/pdeljanov/Symphonia"
+        }
+      ]
+    },
+    {
+      "package": "symphonia-format-riff@0.5.5",
+      "declared_license": "MPL-2.0",
+      "upstream_path": "symphonia-format-riff",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/pdeljanov-Symphonia-6d533f261509/LICENSE",
+          "sha256": "c76f740d1521b9bed9ca7a04ad526c310493c62621b1341d623b431736533b30",
+          "url": "https://raw.githubusercontent.com/pdeljanov/Symphonia/6d533f26150953a882a6a111ebd13f0abf7129d5/LICENSE",
+          "upstream_commit": "6d533f26150953a882a6a111ebd13f0abf7129d5",
+          "upstream_repository": "https://github.com/pdeljanov/Symphonia"
+        }
+      ]
+    },
+    {
+      "package": "symphonia-metadata@0.5.5",
+      "declared_license": "MPL-2.0",
+      "upstream_path": "symphonia-metadata",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/pdeljanov-Symphonia-6d533f261509/LICENSE",
+          "sha256": "c76f740d1521b9bed9ca7a04ad526c310493c62621b1341d623b431736533b30",
+          "url": "https://raw.githubusercontent.com/pdeljanov/Symphonia/6d533f26150953a882a6a111ebd13f0abf7129d5/LICENSE",
+          "upstream_commit": "6d533f26150953a882a6a111ebd13f0abf7129d5",
+          "upstream_repository": "https://github.com/pdeljanov/Symphonia"
+        }
+      ]
+    },
+    {
+      "package": "symphonia-utils-xiph@0.5.5",
+      "declared_license": "MPL-2.0",
+      "upstream_path": "symphonia-utils-xiph",
+      "files": [
+        {
+          "path": "LICENSES/dependencies/pdeljanov-Symphonia-6d533f261509/LICENSE",
+          "sha256": "c76f740d1521b9bed9ca7a04ad526c310493c62621b1341d623b431736533b30",
+          "url": "https://raw.githubusercontent.com/pdeljanov/Symphonia/6d533f26150953a882a6a111ebd13f0abf7129d5/LICENSE",
+          "upstream_commit": "6d533f26150953a882a6a111ebd13f0abf7129d5",
+          "upstream_repository": "https://github.com/pdeljanov/Symphonia"
+        }
+      ]
+    }
+  ],
+  "unresolved": [],
+  "unresolved_correspondence": [
+    "GNU winapi target crate VCS correspondence; lockfile inventory only, not a binary redistribution clearance"
+  ]
+}

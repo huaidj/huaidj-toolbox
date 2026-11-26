@@ -1,0 +1,20 @@
+[package]
+name = "huaidj-rekordbox-scope"
+version = "0.5.10-usable.1"
+edition = "2021"
+license = "GPL-3.0-or-later"
+publish = false
+[dependencies]
+anyhow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+rusqlite = { version = "=0.40.0", features = ["bundled-sqlcipher", "backup"] }
+flate2 = "=1.1.9"
+huaidj-audio-prepare = { path = "../audio-prepare" }
+huaidj-conversion-core = { path = "../conversion-core" }
+huaidj-library-inventory = { path = "../library-inventory" }
+huaidj-identity-cover = { path = "../identity-cover" }
+
+[dev-dependencies]
+sha2.workspace = true

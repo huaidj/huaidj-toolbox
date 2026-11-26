@@ -1,0 +1,24 @@
+[package]
+name = "huaidj-conversion-core"
+version = "0.5.2-encrypted.1"
+edition = "2021"
+license = "GPL-3.0-or-later"
+publish = false
+[dependencies]
+aes.workspace = true
+base64.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+anyhow.workspace = true
+unicode-general-category.workspace = true
+unicode-segmentation.workspace = true
+unicode-normalization.workspace = true
+# Explicit tag-encoding identification (B4-03): chardetng detects a candidate and
+# encoding_rs decodes it without ever substituting a replacement character. Pinned
+# exactly so the vendored offline build stays reproducible.
+encoding_rs = "=0.8.42"
+chardetng = "=1.0.0"
+huaidj-identity-cover = { path = '../identity-cover' }
+dj-audio-bridge = { path = '../../third_party/dj-audio-bridge' }
+tempfile = "=3.27.0"

@@ -1,0 +1,29 @@
+{
+  "schema": "mixtape.public-plan-regression.v1",
+  "license": "GPL-3.0-or-later",
+  "invented_names_ids_paths": true,
+  "real_audio": false,
+  "scope": "Structural plan parser cases; source original records remain private and unchanged",
+  "artifacts": [
+    {
+      "path": "26-06-21-full-20260621-file-organize-plan.json",
+      "sha256": "97680b952666bf19facfb0f92cb4a0cf889cbe2251a3d5378fb97446889b7259",
+      "bytes": 189185
+    },
+    {
+      "path": "26-06-27-full-20260628-playlist-write-plan.json",
+      "sha256": "962b31623cf5b10ac42c80ff4c334a1925dd0c4995cceb35d0b17cd68c43e6ae",
+      "bytes": 447877
+    },
+    {
+      "path": "ui-smoke-20260621-file-organize-plan.json",
+      "sha256": "2c837d9612a35b5574def4531bc552057ddbc37231696b9b60e395bf738d2134",
+      "bytes": 5532
+    },
+    {
+      "path": "ui-smoke-20260621-playlist-write-plan.json",
+      "sha256": "192d1f3ad51ee03a443145daf285c5da6ab3448ece3dc0ad523f610cd8339ca4",
+      "bytes": 17221
+    }
+  ]
+}

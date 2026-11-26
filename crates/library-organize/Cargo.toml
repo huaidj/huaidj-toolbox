@@ -1,0 +1,18 @@
+[package]
+license.workspace = true
+name = "huaidj-library-organize"
+version = "0.5.1-conversion.2"
+edition = "2021"
+publish = false
+[dependencies]
+huaidj-audio-check-native = { path = "../audio-check-native" }
+huaidj-batch-workflow = { path = "../batch-workflow" }
+huaidj-conversion-core = { path = "../conversion-core" }
+huaidj-identity-cover = { path = "../identity-cover" }
+unicode-normalization.workspace = true
+huaidj-djset-plan-preview = { path = "../safe-copy" }
+huaidj-audio-prepare = { path = "../audio-prepare" }
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+chrono = { version = "=0.4.45", default-features = false, features = ["std"] }

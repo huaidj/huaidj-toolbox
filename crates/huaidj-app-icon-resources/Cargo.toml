@@ -1,0 +1,11 @@
+[package]
+name = "huaidj-app-icon-resources"
+version = "0.1.0"
+edition = "2021"
+license.workspace = true
+publish = false
+description = "Build-script helpers: embed the delivered app-icon ICOs into every product EXE and inject the git short hash for --version"
+
+[dev-dependencies]
+serde_json.workspace = true
+sha2.workspace = true

@@ -1,0 +1,25 @@
+{
+  "checks": {
+    "svg_marks_original_paths": true,
+    "lockup_outlines_text_free": true,
+    "png_transparency": true,
+    "ico_frames_verified": true,
+    "dark_light_and_small_size_visually_inspected": true
+  },
+  "ico_sizes": [
+    16,
+    20,
+    24,
+    32,
+    48,
+    64,
+    128,
+    256
+  ],
+  "notes": [
+    "Original app SVG marks do not require fonts.",
+    "Text lockup source requires Noto Sans CJK SC; outlined SVG does not.",
+    "No trademark clearance performed.",
+    "Atlas covers electronic-music history, events, artists, venues and labels."
+  ]
+}

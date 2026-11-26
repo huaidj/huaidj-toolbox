@@ -1,0 +1,18 @@
+{
+  "icon_count": 70,
+  "svg_count": 280,
+  "checks": [
+    "XML parsed",
+    "No script/event attributes",
+    "No duplicate canonical geometry",
+    "Transparent raster boundary <=3/255 alpha"
+  ],
+  "errors": [],
+  "map_marker_checks": [
+    "Two SVG files parse",
+    "All six PNGs have correct dimensions",
+    "All corner pixels fully transparent",
+    "Dark and light abstract map specimen visually inspected"
+  ],
+  "map_marker_errors": []
+}

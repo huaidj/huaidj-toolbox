@@ -1,0 +1,19 @@
+{
+  "schema": "mixtape.design-source.v1",
+  "source_docx_sha256": "3848aa2d47e5542f2b36f781533d79f9279ab71bcff23c6b1705d799378b46a5",
+  "source_zip_sha256": "6b6956cc95f870f39fa125cf936853d60668eaa09b227dbff1a84a3eeb0984b6",
+  "css_from": "supplied 坏DJ工具箱 frontend design / prepare.html; original local provenance retained privately",
+  "prototype_javascript_used": false,
+  "prototype_data_used": false,
+  "native_gui_validation": "CONTROLLED_PREPARE_SMOKE_PASS_OTHER_TOOLS_NOT_RUN",
+  "current_visual_scheme": "B1",
+  "B1_handoff_source": "supplied 坏DJ工具箱 B1 visual handoff; original local path retained privately",
+  "B1_handoff_zip_sha256": "41a80811931681387b78721c639d7e1a7fd646bd6340be31cef2ec88a47b0a6b",
+  "B1_interactions": [
+    "row inspection separate from batch checkbox",
+    "collapsed cover and file details",
+    "right common action settings",
+    "original file and scope visible"
+  ],
+  "classification_tool": "separate workstream; integration remains pending"
+}

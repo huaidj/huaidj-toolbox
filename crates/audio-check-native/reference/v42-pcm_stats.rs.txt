@@ -1,0 +1,40 @@
+#[derive(Default, Debug)]
+struct PcmStats {
+    samples: u64,
+    peak: f64,
+    sum_squares: f64,
+    clipped: u64,
+}
+fn pcm_stats(mut reader: impl Read) -> Result<PcmStats> {
+    let mut stats = PcmStats::default();
+    let mut buffer = [0_u8; 65536];
+    let mut carry = Vec::with_capacity(8);
+    loop {
+        let count = reader.read(&mut buffer)?;
+        if count == 0 {
+            break;
+        }
+        for byte in &buffer[..count] {
+            carry.push(*byte);
+            if carry.len() == 8 {
+                let value = f64::from_le_bytes(carry.as_slice().try_into()?);
+                carry.clear();
+                ensure!(value.is_finite(), "解码得到非有限 PCM 数值");
+                stats.samples = stats
+                    .samples
+                    .checked_add(1)
+                    .ok_or_else(|| anyhow::anyhow!("音频样本过多"))?;
+                ensure!(stats.samples <= 384000 * 8 * 86400_u64, "音频超过 24 小时");
+                stats.peak = stats.peak.max(value.abs());
+                stats.sum_squares += value * value;
+                ensure!(stats.sum_squares.is_finite(), "PCM 能量异常");
+                stats.clipped += u64::from(value.abs() >= 1.0);
+            }
+        }
+    }
+    ensure!(
+        carry.is_empty() && stats.samples > 0,
+        "PCM 解码为空或尾部被截断"
+    );
+    Ok(stats)
+}

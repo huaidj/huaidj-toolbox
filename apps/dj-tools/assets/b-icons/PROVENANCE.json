@@ -1,0 +1,98 @@
+{
+  "schema": "mixtape.user-supplied-b-icons.v1",
+  "source_zip_sha256": "5737948373aa54116636ef3efffbe2bb0d76873daa54d14d884ae14535a44e8d",
+  "source_date": "2026-10-13",
+  "files": [
+    {
+      "path": "svg/huaidj_prepare_b.svg",
+      "sha256": "f3e9cf49d0346d83d6d952ecfdf0184f327e197b8c72363703ed35ec7f78bd39",
+      "bytes": 1179
+    },
+    {
+      "path": "ico/huaidj_prepare_b.ico",
+      "sha256": "9d294047e2fa3509351dd3bf6815d4843fe7b87dc9bf672f295f33130adb0672",
+      "bytes": 21393
+    },
+    {
+      "path": "png/huaidj_prepare_b_1024.png",
+      "sha256": "35ace5279c718c662a3773e3dd2503ea3e2e4f754b0a5e49c14795c27aaa08d3",
+      "bytes": 51035
+    },
+    {
+      "path": "svg/huaidj_prepare_b_light_bg_dark.svg",
+      "sha256": "f0bdee9a84ff1eaea15242f39ec79e04bdbe467c718094b0a966b174a59cfea3",
+      "bytes": 984
+    },
+    {
+      "path": "ico/huaidj_prepare_b_light_bg_dark.ico",
+      "sha256": "0897666b31b7ccb4a6082d0c26fe1b807b718acbef73e7c6e78afb52be117b10",
+      "bytes": 16031
+    },
+    {
+      "path": "png/huaidj_prepare_b_light_bg_dark_1024.png",
+      "sha256": "9d8a1cb36ae5a694a8ebfdddce007603723319a9b93a90b24f8c551082b95be1",
+      "bytes": 34068
+    },
+    {
+      "path": "svg/huaidj_organize_b.svg",
+      "sha256": "0c06f5fbc5da87ca9d8fdc0493e629411fb2e38395e8c022a31040b04b929f1c",
+      "bytes": 1394
+    },
+    {
+      "path": "ico/huaidj_organize_b.ico",
+      "sha256": "1fd1a52f81cf3566788e79280025c710dd1aedbc5b666d08cc94c5f02af9befb",
+      "bytes": 22822
+    },
+    {
+      "path": "png/huaidj_organize_b_1024.png",
+      "sha256": "9bdf534f1661460e24066e1dcf3eaa4b351c7795b72e6fdde839fa3716e0e207",
+      "bytes": 55461
+    },
+    {
+      "path": "svg/huaidj_inspect_b.svg",
+      "sha256": "6f1f272984c703f250cec91a3c311f73f179555d9d9a7b7f272dcb634606322e",
+      "bytes": 1174
+    },
+    {
+      "path": "ico/huaidj_inspect_b.ico",
+      "sha256": "6dfe3659ada03409b92eb4450499cf57024314b46ef68d7ef9493690d1b0cb79",
+      "bytes": 22833
+    },
+    {
+      "path": "png/huaidj_inspect_b_1024.png",
+      "sha256": "95f7ad3f7d184ae4da323345a2da44fd1338c069bcfa8217ccad44f678742c04",
+      "bytes": 55438
+    },
+    {
+      "path": "svg/huaidj_main_b.svg",
+      "sha256": "d58daedb47760e38b2986a5154d9d25600788dc56fa99e5073db544b4082d0b4",
+      "bytes": 1221
+    },
+    {
+      "path": "ico/huaidj_main_b.ico",
+      "sha256": "e6ea5c56bc1b7947e15b9bae654008bfb286c8823cdd7a51b7d7e66c0d95b7dd",
+      "bytes": 19523
+    },
+    {
+      "path": "png/huaidj_main_b_1024.png",
+      "sha256": "53d02ed50f62ab1d4cdba3915508e77ae9e3916a59e6776368960e869e5bc42f",
+      "bytes": 53488
+    }
+  ],
+  "public_asset_rights": "NOT_VERIFIED",
+  "native_display": "NOT_RUN",
+  "asset_bytes_unchanged": true,
+  "main_mark": {
+    "asset": "ico/huaidj_main_b.ico",
+    "source_file": "ico/huai_dj_b.ico",
+    "used_by": "HuaiDJToolbox (unified entry): EXE/shortcut group 100 and dark window group 200",
+    "light_background_variant": "NOT_SUPPLIED",
+    "capability_marks_used_in_app": {
+      "prepare": "svg/huaidj_prepare_b.svg (左栏音频准备页)",
+      "organize": "svg/huaidj_organize_b.svg (曲库整理页)",
+      "inspect": "svg/huaidj_inspect_b.svg (曲库体检页)"
+    },
+    "in_app_use": "左侧能力栏与能力页使用 B 主标的矢量路径（内联 SVG），EXE/窗口图标使用同一文件的 ICO 版本"
+  },
+  "rollback": "删除 assets/b-icons 下新增的 huaidj_main_b.* 与 toolbox bin、native.rs 图标接入前备份，即可回到三工具构建；旧图标引用未删除。"
+}

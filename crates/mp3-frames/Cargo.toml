@@ -1,0 +1,18 @@
+[package]
+license.workspace = true
+name = "huaidj-mp3-frames"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[build-dependencies]
+huaidj-app-icon-resources = { path = "../huaidj-app-icon-resources" }
+
+[dependencies]
+huaidj-job-core = { path = "../job-core" }
+serde = { version = "=1.0.228", features = ["derive"] }
+serde_json = "=1.0.150"
+sha2 = "=0.10.9"
+[[bin]]
+name = "HuaiDJMp3Check"
+path = "src/main.rs"

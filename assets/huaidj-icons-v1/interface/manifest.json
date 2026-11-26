@@ -1,0 +1,708 @@
+{
+  "name": "坏DJ Functional Icons",
+  "version": "1.0.0",
+  "original_geometry": true,
+  "viewBox": [
+    0,
+    0,
+    24,
+    24
+  ],
+  "stroke_width": 1.75,
+  "base_sizes": [
+    16,
+    20,
+    24,
+    32,
+    48
+  ],
+  "mini_program_logical_px": 24,
+  "colors": {
+    "currentColor": "currentColor",
+    "normal-dark": "#C5CDC2",
+    "normal-light": "#080A08",
+    "selected": "#B6FF3B"
+  },
+  "status_note": "Semantic design inventory, not a claim of currently shipped functionality. Toolbox capabilities are proposed pending product inventory validation.",
+  "icons": [
+    {
+      "id": "calendar",
+      "symbol_id": "huai-calendar",
+      "label_zh": "活动 / 日期",
+      "category": "navigation",
+      "aliases": [
+        "events",
+        "date"
+      ],
+      "availability": "historical primary navigation; new UI not asserted",
+      "svg": "svg/currentColor/calendar.svg"
+    },
+    {
+      "id": "moon",
+      "symbol_id": "huai-moon",
+      "label_zh": "今晚",
+      "category": "navigation",
+      "aliases": [
+        "tonight"
+      ],
+      "availability": "historical primary navigation; new UI not asserted",
+      "svg": "svg/currentColor/moon.svg"
+    },
+    {
+      "id": "atlas",
+      "symbol_id": "huai-atlas",
+      "label_zh": "Atlas / 关联图谱",
+      "category": "navigation",
+      "aliases": [],
+      "availability": "historical primary navigation; new UI not asserted",
+      "svg": "svg/currentColor/atlas.svg"
+    },
+    {
+      "id": "info",
+      "symbol_id": "huai-info",
+      "label_zh": "关于",
+      "category": "navigation",
+      "aliases": [
+        "about"
+      ],
+      "availability": "historical primary navigation; new UI not asserted",
+      "svg": "svg/currentColor/info.svg"
+    },
+    {
+      "id": "pin",
+      "symbol_id": "huai-pin",
+      "label_zh": "地点 / 地图",
+      "category": "navigation",
+      "aliases": [
+        "location"
+      ],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/pin.svg"
+    },
+    {
+      "id": "city",
+      "symbol_id": "huai-city",
+      "label_zh": "城市",
+      "category": "navigation",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/city.svg"
+    },
+    {
+      "id": "club",
+      "symbol_id": "huai-club",
+      "label_zh": "俱乐部",
+      "category": "navigation",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/club.svg"
+    },
+    {
+      "id": "headphones",
+      "symbol_id": "huai-headphones",
+      "label_zh": "DJ / 艺人",
+      "category": "navigation",
+      "aliases": [
+        "dj",
+        "artist"
+      ],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/headphones.svg"
+    },
+    {
+      "id": "users",
+      "symbol_id": "huai-users",
+      "label_zh": "阵容",
+      "category": "navigation",
+      "aliases": [
+        "lineup"
+      ],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/users.svg"
+    },
+    {
+      "id": "article",
+      "symbol_id": "huai-article",
+      "label_zh": "来源 / 文章",
+      "category": "navigation",
+      "aliases": [
+        "source"
+      ],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/article.svg"
+    },
+    {
+      "id": "layers",
+      "symbol_id": "huai-layers",
+      "label_zh": "合辑 / 汇总",
+      "category": "navigation",
+      "aliases": [
+        "roundup"
+      ],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/layers.svg"
+    },
+    {
+      "id": "external",
+      "symbol_id": "huai-external",
+      "label_zh": "外部打开",
+      "category": "navigation",
+      "aliases": [
+        "open"
+      ],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/external.svg"
+    },
+    {
+      "id": "share",
+      "symbol_id": "huai-share",
+      "label_zh": "分享",
+      "category": "navigation",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/share.svg"
+    },
+    {
+      "id": "heart",
+      "symbol_id": "huai-heart",
+      "label_zh": "收藏",
+      "category": "navigation",
+      "aliases": [
+        "favorite"
+      ],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/heart.svg"
+    },
+    {
+      "id": "toolbox",
+      "symbol_id": "huai-toolbox",
+      "label_zh": "坏DJ工具箱",
+      "category": "toolbox",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/toolbox.svg"
+    },
+    {
+      "id": "convert",
+      "symbol_id": "huai-convert",
+      "label_zh": "音频转换",
+      "category": "toolbox",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/convert.svg"
+    },
+    {
+      "id": "image",
+      "symbol_id": "huai-image",
+      "label_zh": "封面",
+      "category": "toolbox",
+      "aliases": [
+        "covers"
+      ],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/image.svg"
+    },
+    {
+      "id": "waveform",
+      "symbol_id": "huai-waveform",
+      "label_zh": "音质检测",
+      "category": "toolbox",
+      "aliases": [
+        "quality",
+        "inspect"
+      ],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/waveform.svg"
+    },
+    {
+      "id": "library",
+      "symbol_id": "huai-library",
+      "label_zh": "音乐库",
+      "category": "toolbox",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/library.svg"
+    },
+    {
+      "id": "tag",
+      "symbol_id": "huai-tag",
+      "label_zh": "标签 / 整理",
+      "category": "toolbox",
+      "aliases": [
+        "organize",
+        "tags"
+      ],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/tag.svg"
+    },
+    {
+      "id": "star",
+      "symbol_id": "huai-star",
+      "label_zh": "评分",
+      "category": "toolbox",
+      "aliases": [
+        "ratings"
+      ],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/star.svg"
+    },
+    {
+      "id": "note",
+      "symbol_id": "huai-note",
+      "label_zh": "笔记",
+      "category": "toolbox",
+      "aliases": [
+        "notes"
+      ],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/note.svg"
+    },
+    {
+      "id": "genre",
+      "symbol_id": "huai-genre",
+      "label_zh": "曲风",
+      "category": "toolbox",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/genre.svg"
+    },
+    {
+      "id": "playlist",
+      "symbol_id": "huai-playlist",
+      "label_zh": "播放列表",
+      "category": "toolbox",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/playlist.svg"
+    },
+    {
+      "id": "duplicate",
+      "symbol_id": "huai-duplicate",
+      "label_zh": "重复文件",
+      "category": "toolbox",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/duplicate.svg"
+    },
+    {
+      "id": "purchase",
+      "symbol_id": "huai-purchase",
+      "label_zh": "购买链接",
+      "category": "toolbox",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/purchase.svg"
+    },
+    {
+      "id": "start-convert",
+      "symbol_id": "huai-start-convert",
+      "label_zh": "开始转换",
+      "category": "action",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/start-convert.svg"
+    },
+    {
+      "id": "scan",
+      "symbol_id": "huai-scan",
+      "label_zh": "扫描",
+      "category": "action",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/scan.svg"
+    },
+    {
+      "id": "import",
+      "symbol_id": "huai-import",
+      "label_zh": "导入",
+      "category": "action",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/import.svg"
+    },
+    {
+      "id": "export",
+      "symbol_id": "huai-export",
+      "label_zh": "导出",
+      "category": "action",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/export.svg"
+    },
+    {
+      "id": "folder",
+      "symbol_id": "huai-folder",
+      "label_zh": "文件夹",
+      "category": "action",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/folder.svg"
+    },
+    {
+      "id": "refresh",
+      "symbol_id": "huai-refresh",
+      "label_zh": "刷新",
+      "category": "action",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/refresh.svg"
+    },
+    {
+      "id": "search",
+      "symbol_id": "huai-search",
+      "label_zh": "搜索",
+      "category": "action",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/search.svg"
+    },
+    {
+      "id": "filter",
+      "symbol_id": "huai-filter",
+      "label_zh": "筛选",
+      "category": "action",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/filter.svg"
+    },
+    {
+      "id": "settings",
+      "symbol_id": "huai-settings",
+      "label_zh": "设置",
+      "category": "action",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/settings.svg"
+    },
+    {
+      "id": "play",
+      "symbol_id": "huai-play",
+      "label_zh": "播放",
+      "category": "action",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/play.svg"
+    },
+    {
+      "id": "pause",
+      "symbol_id": "huai-pause",
+      "label_zh": "暂停",
+      "category": "action",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/pause.svg"
+    },
+    {
+      "id": "stop",
+      "symbol_id": "huai-stop",
+      "label_zh": "停止",
+      "category": "action",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/stop.svg"
+    },
+    {
+      "id": "close",
+      "symbol_id": "huai-close",
+      "label_zh": "取消 / 关闭",
+      "category": "action",
+      "aliases": [
+        "cancel"
+      ],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/close.svg"
+    },
+    {
+      "id": "check",
+      "symbol_id": "huai-check",
+      "label_zh": "完成 / 成功",
+      "category": "status",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/check.svg"
+    },
+    {
+      "id": "warning",
+      "symbol_id": "huai-warning",
+      "label_zh": "警告",
+      "category": "status",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/warning.svg"
+    },
+    {
+      "id": "error",
+      "symbol_id": "huai-error",
+      "label_zh": "失败 / 错误",
+      "category": "status",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/error.svg"
+    },
+    {
+      "id": "unknown",
+      "symbol_id": "huai-unknown",
+      "label_zh": "未知",
+      "category": "status",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/unknown.svg"
+    },
+    {
+      "id": "undo",
+      "symbol_id": "huai-undo",
+      "label_zh": "撤销",
+      "category": "action",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/undo.svg"
+    },
+    {
+      "id": "backup",
+      "symbol_id": "huai-backup",
+      "label_zh": "备份",
+      "category": "action",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/backup.svg"
+    },
+    {
+      "id": "restore",
+      "symbol_id": "huai-restore",
+      "label_zh": "恢复",
+      "category": "action",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/restore.svg"
+    },
+    {
+      "id": "link",
+      "symbol_id": "huai-link",
+      "label_zh": "链接",
+      "category": "action",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/link.svg"
+    },
+    {
+      "id": "unlink",
+      "symbol_id": "huai-unlink",
+      "label_zh": "断开链接",
+      "category": "action",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/unlink.svg"
+    },
+    {
+      "id": "chevron-left",
+      "symbol_id": "huai-chevron-left",
+      "label_zh": "向左",
+      "category": "action",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/chevron-left.svg"
+    },
+    {
+      "id": "chevron-right",
+      "symbol_id": "huai-chevron-right",
+      "label_zh": "向右",
+      "category": "action",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/chevron-right.svg"
+    },
+    {
+      "id": "chevron-up",
+      "symbol_id": "huai-chevron-up",
+      "label_zh": "向上",
+      "category": "action",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/chevron-up.svg"
+    },
+    {
+      "id": "chevron-down",
+      "symbol_id": "huai-chevron-down",
+      "label_zh": "向下",
+      "category": "action",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/chevron-down.svg"
+    },
+    {
+      "id": "menu",
+      "symbol_id": "huai-menu",
+      "label_zh": "菜单",
+      "category": "action",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/menu.svg"
+    },
+    {
+      "id": "download",
+      "symbol_id": "huai-download",
+      "label_zh": "下载",
+      "category": "action",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/download.svg"
+    },
+    {
+      "id": "lock",
+      "symbol_id": "huai-lock",
+      "label_zh": "隐私 / 锁定",
+      "category": "action",
+      "aliases": [
+        "privacy"
+      ],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/lock.svg"
+    },
+    {
+      "id": "scan-cover",
+      "symbol_id": "huai-scan-cover",
+      "label_zh": "扫描封面",
+      "category": "action",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/scan-cover.svg"
+    },
+    {
+      "id": "scan-quality",
+      "symbol_id": "huai-scan-quality",
+      "label_zh": "扫描音质",
+      "category": "action",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/scan-quality.svg"
+    },
+    {
+      "id": "folder-discover",
+      "symbol_id": "huai-folder-discover",
+      "label_zh": "自动发现文件夹",
+      "category": "toolbox",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/folder-discover.svg"
+    },
+    {
+      "id": "cover-repair",
+      "symbol_id": "huai-cover-repair",
+      "label_zh": "修复封面",
+      "category": "toolbox",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/cover-repair.svg"
+    },
+    {
+      "id": "distance",
+      "symbol_id": "huai-distance",
+      "label_zh": "距离",
+      "category": "navigation",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/distance.svg"
+    },
+    {
+      "id": "room",
+      "symbol_id": "huai-room",
+      "label_zh": "场地分厅",
+      "category": "navigation",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/room.svg"
+    },
+    {
+      "id": "set",
+      "symbol_id": "huai-set",
+      "label_zh": "SET / 演出录音",
+      "category": "reserved",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/set.svg"
+    },
+    {
+      "id": "clock",
+      "symbol_id": "huai-clock",
+      "label_zh": "时间",
+      "category": "navigation",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/clock.svg"
+    },
+    {
+      "id": "ticket",
+      "symbol_id": "huai-ticket",
+      "label_zh": "票务",
+      "category": "navigation",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/ticket.svg"
+    },
+    {
+      "id": "map",
+      "symbol_id": "huai-map",
+      "label_zh": "地图视图",
+      "category": "navigation",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/map.svg"
+    },
+    {
+      "id": "list",
+      "symbol_id": "huai-list",
+      "label_zh": "列表视图",
+      "category": "navigation",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/list.svg"
+    },
+    {
+      "id": "locate",
+      "symbol_id": "huai-locate",
+      "label_zh": "当前位置",
+      "category": "navigation",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/locate.svg"
+    },
+    {
+      "id": "sort",
+      "symbol_id": "huai-sort",
+      "label_zh": "排序",
+      "category": "action",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/sort.svg"
+    },
+    {
+      "id": "select-all",
+      "symbol_id": "huai-select-all",
+      "label_zh": "全选",
+      "category": "action",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/select-all.svg"
+    },
+    {
+      "id": "save",
+      "symbol_id": "huai-save",
+      "label_zh": "写回 / 保存",
+      "category": "action",
+      "aliases": [],
+      "availability": "proposed semantic mapping; implementation not asserted",
+      "svg": "svg/currentColor/save.svg"
+    }
+  ],
+  "map_markers": {
+    "manifest": "map-markers/manifest.json",
+    "anchor": [
+      0.5,
+      1
+    ],
+    "logical_size": [
+      32,
+      40
+    ]
+  }
+}

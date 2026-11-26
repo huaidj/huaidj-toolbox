@@ -1,0 +1,15 @@
+[package]
+name = "huaidj-identity-cover"
+version = "0.2.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+[dependencies]
+aes.workspace = true
+base64.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+unicode-normalization.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "=0.61.2", features = ["Win32_Foundation", "Win32_Networking_WinHttp", "Win32_System_Threading", "Win32_Security", "Win32_Security_Cryptography"] }

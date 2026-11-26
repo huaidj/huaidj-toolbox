@@ -1,0 +1,30 @@
+[package]
+name = "huaidj-beatgrid"
+version = "0.1.0"
+edition = "2021"
+license.workspace = true
+publish = false
+description = "P6 只读能力：解析 rekordbox ANLZ 分析文件（BPM/拍格/Cue 盘点）并从音频自算常数速度拍格做只读对比"
+
+[build-dependencies]
+huaidj-app-icon-resources = { path = "../huaidj-app-icon-resources" }
+
+[dependencies]
+anyhow = "=1.0.102"
+serde = { version = "=1.0.228", features = ["derive"] }
+serde_json = { version = "=1.0.150", features = ["float_roundtrip"] }
+sha2 = "=0.10.9"
+# ANLZ 解析（MPL-2.0；只在 crate 内部使用，类型不进入公共 API）。
+rekordcrate = "=0.3.0"
+# rekordcrate BinRead/BinWrite 所需的 trait（与 rekordcrate 选中的版本一致）。
+binrw = "=0.14.2"
+# 音频解码（WAV/AIFF/MP3/FLAC）用于自算拍格。默认特性不含 mp3，显式开启。
+symphonia = { version = "=0.5.5", default-features = false, features = ["wav", "aiff", "pcm", "mp3", "flac"] }
+# 起音包络（频谱通量）所需的 FFT。
+rustfft = "=6.4.1"
+# 自算 BPM 的独立第三人称交叉核对（可选 CLI 开关 --stratum）。ml 特性保持关闭（占位实现）。
+stratum-dsp = { version = "=1.0.0", default-features = false }
+
+[[bin]]
+name = "HuaiDJBeatgrid"
+path = "src/main.rs"
